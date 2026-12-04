@@ -1,0 +1,78 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "vgc2prontos002",
+  "position": {
+    "x": 269.15887850467288,
+    "y": 55.825545171339563,
+    "z": 0,
+    "height": 150,
+    "width": 232,
+    "tabOrder": 2
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "NotasFiscais"
+                    }
+                  },
+                  "Property": "Qtd Prontos"
+                }
+              },
+              "queryRef": "NotasFiscais.Qtd Prontos",
+              "nativeQueryRef": "Qtd Prontos"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "categoryLabels": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "6b242709b567f8122061",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "NotasFiscais"
+              }
+            },
+            "Property": "Qtd Prontos"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

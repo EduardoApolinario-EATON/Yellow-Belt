@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "name": "d1e1f10112233445566b",
+  "position": {
+    "x": 936,
+    "y": 72,
+    "z": 1000,
+    "height": 120,
+    "width": 320,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "NotasFiscais"
+                    }
+                  },
+                  "Property": "QtdChaves"
+                }
+              },
+              "queryRef": "NotasFiscais.QtdChaves",
+              "nativeQueryRef": "QtdChaves"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

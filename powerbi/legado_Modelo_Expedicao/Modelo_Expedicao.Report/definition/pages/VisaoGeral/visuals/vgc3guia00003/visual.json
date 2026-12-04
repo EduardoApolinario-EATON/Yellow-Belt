@@ -1,0 +1,56 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "vgc3guia00003",
+  "position": {
+    "x": 520.37383177570086,
+    "y": 55.825545171339563,
+    "z": 0,
+    "height": 150,
+    "width": 232,
+    "tabOrder": 3
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "NotasFiscais"
+                    }
+                  },
+                  "Property": "Qtd Paga Guia"
+                }
+              },
+              "queryRef": "NotasFiscais.Qtd Paga Guia",
+              "nativeQueryRef": "Qtd Paga Guia"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "1e08c552e22a33f3fb58",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "NotasFiscais"
+              }
+            },
+            "Property": "Qtd Paga Guia"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

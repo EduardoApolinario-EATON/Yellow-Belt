@@ -1,0 +1,56 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "vgc4oleo00004",
+  "position": {
+    "x": 767.601246105919,
+    "y": 55.825545171339563,
+    "z": 0,
+    "height": 150,
+    "width": 232,
+    "tabOrder": 4
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "NotasFiscais"
+                    }
+                  },
+                  "Property": "Qtd Oleo"
+                }
+              },
+              "queryRef": "NotasFiscais.Qtd Oleo",
+              "nativeQueryRef": "Qtd Oleo"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "bb8b73eb2d43410a23cf",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "NotasFiscais"
+              }
+            },
+            "Property": "Qtd Oleo"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

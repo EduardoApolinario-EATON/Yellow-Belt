@@ -1,0 +1,26 @@
+table HZ_CUST_ACCOUNTS
+	lineageTag: exp-hz-cust-accounts
+
+	column CUST_ACCOUNT_ID
+		dataType: string
+		lineageTag: exp-hca-cust-account-id
+		summarizeBy: none
+		sourceColumn: CUST_ACCOUNT_ID
+
+	column PARTY_ID
+		dataType: string
+		lineageTag: exp-hca-party-id
+		summarizeBy: none
+		sourceColumn: PARTY_ID
+
+	partition HZ_CUST_ACCOUNTS-Partition = m
+		mode: import
+		source =
+				let
+					Source = PowerBI.Dataflows(null),
+					Workspace = Source{[workspaceId=#"WorkspaceId"]}[Data],
+					Dataflow = Workspace{[dataflowName="BRZ_ORACLE_AR_MST"]}[Data],
+					Entity = Dataflow{[entity="HZ_CUST_ACCOUNTS"]}[Data]
+				in
+					Entity
+
