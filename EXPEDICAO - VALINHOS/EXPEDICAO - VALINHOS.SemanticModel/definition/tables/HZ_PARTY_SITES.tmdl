@@ -1,0 +1,26 @@
+table HZ_PARTY_SITES
+	lineageTag: exp-hz-party-sites
+
+	column PARTY_SITE_ID
+		dataType: string
+		lineageTag: exp-hps-party-site-id
+		summarizeBy: none
+		sourceColumn: PARTY_SITE_ID
+
+	column LOCATION_ID
+		dataType: string
+		lineageTag: exp-hps-location-id
+		summarizeBy: none
+		sourceColumn: LOCATION_ID
+
+	partition HZ_PARTY_SITES-Partition = m
+		mode: import
+		source =
+				let
+					Source = PowerBI.Dataflows(null),
+					Workspace = Source{[workspaceId=#"WorkspaceId"]}[Data],
+					Dataflow = Workspace{[dataflowName="BRZ_ORACLE_AR_MST"]}[Data],
+					Entity = Dataflow{[entity="HZ_PARTY_SITES"]}[Data]
+				in
+					Entity
+

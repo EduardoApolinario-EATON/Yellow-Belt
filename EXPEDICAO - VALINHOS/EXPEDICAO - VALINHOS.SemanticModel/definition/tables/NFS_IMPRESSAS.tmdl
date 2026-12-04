@@ -1,0 +1,375 @@
+table NFS_IMPRESSAS
+	lineageTag: f828a803-dff1-445d-8529-00ce9c3b75d1
+
+	column Chave
+		dataType: string
+		lineageTag: 66800f6e-0bcf-4312-b5fe-b3a9dbaabae2
+		summarizeBy: none
+		sourceColumn: Chave
+
+		annotation SummarizationSetBy = Automatic
+
+	column NF
+		dataType: string
+		lineageTag: a0ce13ad-cfeb-41e3-a325-9e9ae29f222b
+		summarizeBy: none
+		sourceColumn: NF
+
+		annotation SummarizationSetBy = Automatic
+
+	column DataImpressao
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 13d66d1c-80fb-4222-8656-84848c7219b2
+		summarizeBy: none
+		sourceColumn: DataImpressao
+
+		variation Variation
+			isDefault
+			relationship: 48619206-8fc1-4b98-bb96-9bbf342e7a3b
+			defaultHierarchy: LocalDateTable_fd5fda51-169a-49e8-bfa7-d45fbc58a8c4.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+	column Ciclo
+		dataType: string
+		lineageTag: 107aefaa-8f23-4528-a513-e64c4207fa8a
+		summarizeBy: none
+		sourceColumn: Ciclo
+
+		annotation SummarizationSetBy = Automatic
+
+	column NomeArquivo
+		dataType: string
+		lineageTag: 58b49979-6f97-4e49-8bb6-5f4371e7b3cd
+		summarizeBy: none
+		sourceColumn: NomeArquivo
+
+		annotation SummarizationSetBy = Automatic
+
+	column PastaDestino
+		dataType: string
+		lineageTag: c81af7b9-a3d5-4b12-83eb-b99dbd802edd
+		summarizeBy: none
+		sourceColumn: PastaDestino
+
+		annotation SummarizationSetBy = Automatic
+
+	column CNPJ
+		dataType: string
+		lineageTag: 3eb1f2bd-ca02-418c-8034-6356bc4112a5
+		summarizeBy: none
+		sourceColumn: CNPJ
+
+		annotation SummarizationSetBy = Automatic
+
+	column OrdemClassificacao
+		dataType: double
+		lineageTag: c2ec7b45-9319-43ec-ae07-91c8b0d558a6
+		summarizeBy: sum
+		sourceColumn: OrdemClassificacao
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Cliente
+		dataType: string
+		lineageTag: c8142137-b912-4f31-af24-6db55654182f
+		summarizeBy: none
+		sourceColumn: Cliente
+
+		annotation SummarizationSetBy = Automatic
+
+	column UF
+		dataType: string
+		lineageTag: fd4aec0b-3770-426b-8f68-441830277883
+		summarizeBy: none
+		sourceColumn: UF
+
+		annotation SummarizationSetBy = Automatic
+
+	column Delivery
+		dataType: string
+		lineageTag: 1da35513-112d-4569-a154-beeb84b3ad56
+		summarizeBy: none
+		sourceColumn: Delivery
+
+		annotation SummarizationSetBy = Automatic
+
+	column NotaMae
+		dataType: string
+		lineageTag: 5f464f33-d495-4c1b-841d-121a7deeb322
+		summarizeBy: none
+		sourceColumn: NotaMae
+
+		annotation SummarizationSetBy = Automatic
+
+	column SubLoc
+		dataType: string
+		lineageTag: 5cc47df7-655e-450b-ab97-2f907617b963
+		summarizeBy: none
+		sourceColumn: SubLoc
+
+		annotation SummarizationSetBy = Automatic
+
+	column Volume
+		dataType: string
+		lineageTag: 8d2268c2-1ed2-4ecd-9d11-700c1b3aee56
+		summarizeBy: none
+		sourceColumn: Volume
+
+		annotation SummarizationSetBy = Automatic
+
+	column Transp
+		dataType: string
+		lineageTag: e23ad8ba-d734-423d-b5f8-f12a22917770
+		summarizeBy: none
+		sourceColumn: Transp
+
+		annotation SummarizationSetBy = Automatic
+
+	column StatusFiscal
+		dataType: string
+		lineageTag: 6bc8484c-0ad4-41ff-9f51-533ab68772c6
+		summarizeBy: none
+		sourceColumn: StatusFiscal
+
+		annotation SummarizationSetBy = Automatic
+
+	column CaseRila
+		dataType: string
+		lineageTag: 3aa5de8e-9b03-483e-92e9-7107bc0a6c4f
+		summarizeBy: none
+		sourceColumn: CaseRila
+
+		annotation SummarizationSetBy = Automatic
+
+	column CFOP
+		dataType: string
+		lineageTag: 0405de8e-aa01-4104-93ba-072081666985
+		summarizeBy: none
+		sourceColumn: CFOP
+
+		annotation SummarizationSetBy = Automatic
+
+	column Apta
+		dataType: string
+		lineageTag: af194332-bd0d-49fb-bb42-7dc2420fb3eb
+		summarizeBy: none
+		sourceColumn: Apta
+
+		annotation SummarizationSetBy = Automatic
+
+	column ICMS_ST
+		dataType: double
+		lineageTag: 4e810f99-12c1-44e8-8923-b7c7e181b7f3
+		summarizeBy: sum
+		sourceColumn: ICMS_ST
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column FCP_ST
+		dataType: double
+		lineageTag: 105fece0-66ed-42b1-8c0a-209dffc557de
+		summarizeBy: sum
+		sourceColumn: FCP_ST
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Color Tag'
+		dataType: string
+		lineageTag: 5add2440-6626-4737-98ea-26e1fff864ff
+		summarizeBy: none
+		sourceColumn: Color Tag
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Compliance Asset Id'
+		dataType: string
+		lineageTag: b20e1e01-ebfe-4f95-bedb-abc3193bf9f4
+		summarizeBy: none
+		sourceColumn: Compliance Asset Id
+
+		annotation SummarizationSetBy = Automatic
+
+	column ID
+		dataType: int64
+		formatString: 0
+		lineageTag: afd80f8e-afe7-4a19-ad11-45db6e4d5d22
+		summarizeBy: count
+		sourceColumn: ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Content Type'
+		dataType: string
+		lineageTag: 9cadfbd0-87dd-4544-a23a-c4a965562420
+		summarizeBy: none
+		sourceColumn: Content Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column Modified
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 905104b2-17cb-4de6-b40e-c8160bd3931f
+		summarizeBy: none
+		sourceColumn: Modified
+
+		variation Variation
+			isDefault
+			relationship: 0c043433-001f-4f16-99fe-a7eb9893c6c4
+			defaultHierarchy: LocalDateTable_b07b58e9-e2ff-43f8-bbd3-79fa06ebfba0.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+	column Created
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 46d4c1ca-02ea-4ded-8f42-6ddc72f282c4
+		summarizeBy: none
+		sourceColumn: Created
+
+		variation Variation
+			isDefault
+			relationship: dcf35fb5-3ef4-42a4-9cee-2c6317dba2b1
+			defaultHierarchy: LocalDateTable_0120d059-ae34-49cb-8e14-55df3fef6559.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Created By'
+		dataType: string
+		lineageTag: 95a5ee8a-bd3c-4ccc-b986-81d4543abfb0
+		summarizeBy: none
+		sourceColumn: Created By
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Modified By'
+		dataType: string
+		lineageTag: e73f9000-a330-41a8-8958-49fa5438e991
+		summarizeBy: none
+		sourceColumn: Modified By
+
+		annotation SummarizationSetBy = Automatic
+
+	column Version
+		dataType: string
+		lineageTag: 547b723a-44aa-4a2f-a64c-6156a20faccd
+		summarizeBy: none
+		sourceColumn: Version
+
+		annotation SummarizationSetBy = Automatic
+
+	column Attachments
+		dataType: string
+		lineageTag: ea2968f3-66fc-425b-946c-b2b6f01795c5
+		summarizeBy: none
+		sourceColumn: Attachments
+
+		annotation SummarizationSetBy = Automatic
+
+	column Edit
+		dataType: string
+		lineageTag: ee426499-b1af-47d9-8521-f067dcb4391d
+		summarizeBy: none
+		sourceColumn: Edit
+
+		annotation SummarizationSetBy = Automatic
+
+	column Type
+		dataType: string
+		lineageTag: f4f7b6d1-d376-480e-8d1a-e7a1198dfb86
+		summarizeBy: none
+		sourceColumn: Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Item Child Count'
+		dataType: string
+		lineageTag: dcc20325-678f-4d27-8011-e5ec3569b33f
+		summarizeBy: none
+		sourceColumn: Item Child Count
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Folder Child Count'
+		dataType: string
+		lineageTag: a54033f0-61b7-4f3e-b140-244b4e80ed03
+		summarizeBy: none
+		sourceColumn: Folder Child Count
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Label setting'
+		dataType: string
+		lineageTag: c7ae736a-8119-4b62-8ed2-66524f052f69
+		summarizeBy: none
+		sourceColumn: Label setting
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Retention label'
+		dataType: string
+		lineageTag: 24a0aa8b-102e-4d3a-8ec6-a80c8e0c3ef8
+		summarizeBy: none
+		sourceColumn: Retention label
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Retention label Applied'
+		dataType: string
+		lineageTag: 97a02dce-1f8a-464a-8bb1-64cafc634632
+		summarizeBy: none
+		sourceColumn: Retention label Applied
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Label applied by'
+		dataType: string
+		lineageTag: b29a478e-5549-4ae6-a69c-a70d1ed4880e
+		summarizeBy: none
+		sourceColumn: Label applied by
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Item is a Record'
+		dataType: string
+		lineageTag: 60403ce1-046f-48c5-a3b2-dcadb8dafcf8
+		summarizeBy: none
+		sourceColumn: Item is a Record
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'App Created By'
+		dataType: string
+		lineageTag: d41f29c0-1adc-40e8-82ad-aad8e9663871
+		summarizeBy: none
+		sourceColumn: App Created By
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'App Modified By'
+		dataType: string
+		lineageTag: 13d6b191-d6be-4dc4-812b-cf1e38341495
+		summarizeBy: none
+		sourceColumn: App Modified By
+
+		annotation SummarizationSetBy = Automatic
+
+	partition NFS_IMPRESSAS = m
+		mode: import
+		source =
+				let
+				  Origem = SharePoint.Tables("https://eaton.sharepoint.com/sites/Expedio-Valinhos", [Implementation = "2.0", ViewMode = "All"]),
+				  #"Navegação 1" = Origem{[Id = "6829761a-54a9-4496-98f8-acff4f935cf8"]}[Items]
+				in
+				  #"Navegação 1"
+
+	annotation PBI_ResultType = Table
+
