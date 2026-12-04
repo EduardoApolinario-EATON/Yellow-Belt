@@ -1,5 +1,0 @@
-expression WorkspaceId = "ee6c85f4-c90f-440e-8433-bb036d02ade7" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
-	lineageTag: exp-workspaceid-param
-
-	annotation PBI_ResultType = Text
-
