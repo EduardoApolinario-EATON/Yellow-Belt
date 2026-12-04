@@ -1,0 +1,21 @@
+table Atualizacao
+	lineageTag: exp-atualizacao
+
+	column UltimaAtualizacao
+		dataType: string
+		lineageTag: exp-atu-ultima
+		summarizeBy: none
+		sourceColumn: UltimaAtualizacao
+
+	partition Atualizacao-Partition = m
+		mode: import
+		source =
+				let
+					Agora = DateTimeZone.SwitchZone(DateTimeZone.UtcNow(), -3),
+					Texto = DateTime.ToText(DateTimeZone.RemoveZone(Agora), "dd/MM/yyyy HH:mm"),
+					T = #table(type table [UltimaAtualizacao = text], {{Texto}})
+				in
+					T
+
+	annotation PBI_ResultType = Table
+

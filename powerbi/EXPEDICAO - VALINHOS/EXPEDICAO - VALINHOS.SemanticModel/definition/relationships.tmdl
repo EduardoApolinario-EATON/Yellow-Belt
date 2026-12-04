@@ -1,0 +1,40 @@
+relationship d74a88bb-e7a0-4a78-b6c9-751b4c58b7f0
+	joinOnDateBehavior: datePartOnly
+	fromColumn: RA_CUSTOMER_TRX_ALL.TRX_DATE
+	toColumn: LocalDateTable_75b1a6bd-69bb-4190-97c4-4ae97685a9fc.Date
+
+relationship b7abde27-5676-43b7-bdf1-b5ba1780b2af
+	joinOnDateBehavior: datePartOnly
+	fromColumn: RA_CUSTOMER_TRX_ALL.LAST_UPDATE_DATE
+	toColumn: LocalDateTable_0d6ef053-9b7e-4051-9f48-3c19aa769754.Date
+
+relationship bb6bc7b8-2556-428b-8db5-ac2600ef64aa
+	joinOnDateBehavior: datePartOnly
+	fromColumn: CLL_F031_ELECTRONIC_TRX_ALL.LAST_UPDATE_DATE
+	toColumn: LocalDateTable_4901191a-dfcf-419b-82b2-ee452b20d109.Date
+
+relationship 490b5df7-0b54-4de6-8761-afe282026039
+	joinOnDateBehavior: datePartOnly
+	fromColumn: NotasFiscais.TRX_DATE
+	toColumn: LocalDateTable_dcfc61c7-bfe5-4165-8953-6079a7c27932.Date
+
+relationship cfbe11fe-e325-47fa-8cd9-fdab490188c4
+	joinOnDateBehavior: datePartOnly
+	fromColumn: NotasFiscais.DATA_HORA_FAT
+	toColumn: LocalDateTable_8d5ac244-c7c9-43bc-a6de-00cf6af21fce.Date
+
+relationship 48619206-8fc1-4b98-bb96-9bbf342e7a3b
+	joinOnDateBehavior: datePartOnly
+	fromColumn: NFS_IMPRESSAS.DataImpressao
+	toColumn: LocalDateTable_fd5fda51-169a-49e8-bfa7-d45fbc58a8c4.Date
+
+relationship 0c043433-001f-4f16-99fe-a7eb9893c6c4
+	joinOnDateBehavior: datePartOnly
+	fromColumn: NFS_IMPRESSAS.Modified
+	toColumn: LocalDateTable_b07b58e9-e2ff-43f8-bbd3-79fa06ebfba0.Date
+
+relationship dcf35fb5-3ef4-42a4-9cee-2c6317dba2b1
+	joinOnDateBehavior: datePartOnly
+	fromColumn: NFS_IMPRESSAS.Created
+	toColumn: LocalDateTable_0120d059-ae34-49cb-8e14-55df3fef6559.Date
+

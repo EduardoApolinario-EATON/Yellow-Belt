@@ -1,0 +1,44 @@
+table HZ_LOCATIONS
+	lineageTag: exp-hz-locations
+
+	column LOCATION_ID
+		dataType: string
+		lineageTag: exp-hl-location-id
+		summarizeBy: none
+		sourceColumn: LOCATION_ID
+
+	column STATE
+		dataType: string
+		lineageTag: exp-hl-state
+		summarizeBy: none
+		sourceColumn: STATE
+
+	column GLOBAL_ATTRIBUTE3
+		dataType: string
+		lineageTag: exp-hl-global-attribute3
+		summarizeBy: none
+		sourceColumn: GLOBAL_ATTRIBUTE3
+
+	column GLOBAL_ATTRIBUTE4
+		dataType: string
+		lineageTag: exp-hl-global-attribute4
+		summarizeBy: none
+		sourceColumn: GLOBAL_ATTRIBUTE4
+
+	column GLOBAL_ATTRIBUTE5
+		dataType: string
+		lineageTag: exp-hl-global-attribute5
+		summarizeBy: none
+		sourceColumn: GLOBAL_ATTRIBUTE5
+
+	partition HZ_LOCATIONS-Partition = m
+		mode: import
+		source =
+				let
+					Source = PowerBI.Dataflows(null),
+					Workspace = Source{[workspaceId=#"WorkspaceId"]}[Data],
+					Dataflow = Workspace{[dataflowName="BRZ_ORACLE_AR_MST"]}[Data],
+					Entity = Dataflow{[entity="HZ_LOCATIONS"]}[Data]
+				in
+					Entity
+

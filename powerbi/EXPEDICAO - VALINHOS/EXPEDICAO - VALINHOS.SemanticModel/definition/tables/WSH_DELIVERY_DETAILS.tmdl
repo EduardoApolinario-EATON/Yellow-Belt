@@ -1,0 +1,72 @@
+table WSH_DELIVERY_DETAILS
+	lineageTag: exp-wsh-delivery-details
+
+	column DELIVERY_DETAIL_ID
+		dataType: string
+		lineageTag: exp-wdd-delivery-detail-id
+		summarizeBy: none
+		sourceColumn: DELIVERY_DETAIL_ID
+
+	column SOURCE_CODE
+		dataType: string
+		lineageTag: exp-wdd-source-code
+		summarizeBy: none
+		sourceColumn: SOURCE_CODE
+
+	column SOURCE_LINE_ID
+		dataType: string
+		lineageTag: exp-wdd-source-line-id
+		summarizeBy: none
+		sourceColumn: SOURCE_LINE_ID
+
+	column SHIPPED_QUANTITY
+		dataType: double
+		lineageTag: exp-wdd-shipped-quantity
+		summarizeBy: sum
+		sourceColumn: SHIPPED_QUANTITY
+
+	column LOCATOR_ID
+		dataType: string
+		lineageTag: exp-wdd-locator-id
+		summarizeBy: none
+		sourceColumn: LOCATOR_ID
+
+	column INVENTORY_ITEM_ID
+		dataType: string
+		lineageTag: exp-wdd-inventory-item-id
+		summarizeBy: none
+		sourceColumn: INVENTORY_ITEM_ID
+
+	column ORGANIZATION_ID
+		dataType: string
+		lineageTag: exp-wdd-organization-id
+		summarizeBy: none
+		sourceColumn: ORGANIZATION_ID
+
+	column SUBINVENTORY
+		dataType: string
+		lineageTag: exp-wdd-subinventory
+		summarizeBy: none
+		sourceColumn: SUBINVENTORY
+
+	column SHIPMENT_PRIORITY_CODE
+		dataType: string
+		lineageTag: exp-wdd-shipment-priority-code
+		summarizeBy: none
+		sourceColumn: SHIPMENT_PRIORITY_CODE
+
+	partition WSH_DELIVERY_DETAILS-Partition = m
+		mode: import
+		source =
+				let
+					Source = PowerBI.Dataflows(null),
+					Workspace = Source{[workspaceId=#"WorkspaceId"]}[Data],
+					Dataflow = Workspace{[dataflowName="BRZ_ORACLE_WSH_DOC"]}[Data],
+					Entity = Dataflow{[entity="WSH_DELIVERY_DETAILS"]}[Data],
+					Cutoff = Date.AddDays(Date.From(DateTime.LocalNow()), -45),
+					AFT = Table.SelectRows(Entity, each [ORGANIZATION_ID] = "1627" and [LAST_UPDATE_DATE] <> null and Date.From([LAST_UPDATE_DATE]) >= Cutoff),
+					// dedup: WSH_DOC une tiers (CUR+HST+ARCH) sem deduplicar; DELIVERY_DETAIL_ID repete na fronteira
+					Deduped = Table.Distinct(AFT, {"DELIVERY_DETAIL_ID"})
+				in
+					Deduped
+
