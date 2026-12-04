@@ -1,20 +1,20 @@
-# Yellow Belt - Expedicao
+# Power BI - Expedicao
 
-Documentacao do projeto de apoio a expedicao, com Power BI e classificacao de PDFs por Power Automate no SharePoint.
+Projetos Power BI (PBIP) da expedicao. A fonte oficial do modelo permanece em `mobility-powerbi-architecture`, diretorio `reports/EXPEDICAO_AFT/`. Esta pasta e copia de referencia para revisao da documentacao; nao manter duas linhas de desenvolvimento do mesmo modelo.
 
-## Referencia e estado atual
+## Conteudo
 
-- Revisao documental: 2026-10-14.
-- [Dataset/Modelo_Expedicao.pbip](Dataset/Modelo_Expedicao.pbip) e a copia da versao atual fornecida para esta revisao. A fonte oficial continua no repositorio `mobility-powerbi-architecture`, em `reports/EXPEDICAO_AFT/`.
-- Confirmado pelo responsavel: Power BI, botao de atualizar o modelo, botao de paga guias e botao de processar ciclo, que classifica PDFs em pastas do SharePoint conforme a Lista de Impressao.
-- Publicacao em producao, acesso, responsaveis, horarios e SLAs: a confirmar. Presenca de codigo ou de um visual nao comprova homologacao.
-- Entrega desta revisao: Markdown. PDFs existentes nao constituem a versao atualizada.
+- [EXPEDICAO - VALINHOS](EXPEDICAO%20-%20VALINHOS/): versao atual.
+  - [EXPEDICAO - VALINHOS.pbip](EXPEDICAO%20-%20VALINHOS/EXPEDICAO%20-%20VALINHOS.pbip): ponto de abertura do projeto.
+  - `EXPEDICAO - VALINHOS.Report/`: paginas e visuais em JSON e recursos estaticos.
+  - `EXPEDICAO - VALINHOS.SemanticModel/`: tabelas, consultas M, medidas/colunas DAX e relacionamentos em TMDL.
+  - [NotasFiscais.tmdl](EXPEDICAO%20-%20VALINHOS/EXPEDICAO%20-%20VALINHOS.SemanticModel/definition/tables/NotasFiscais.tmdl): classificacao, ordem e nomes dos PDFs.
+  - [LOGICA_DO_REPORT.md](EXPEDICAO%20-%20VALINHOS/LOGICA_DO_REPORT.md): logica das paginas do report.
+- [legado_Modelo_Expedicao](legado_Modelo_Expedicao/): modelo anterior, mantido como historico.
+- [contextos](contextos/): contextos de apoio (merge de PDFs).
 
-## Documentacao
+## Como consultar
 
-- [Indice do projeto e fases DMAIC](Yellow_Belt-Expedicao-develop/Yellow_Belt-Expedicao-develop/README.md).
-- [Documentacao da ferramenta](Yellow_Belt-Expedicao-develop/Yellow_Belt-Expedicao-develop/docs_ferramenta/README.md).
-- [Guia de uso da expedicao](Yellow_Belt-Expedicao-develop/Yellow_Belt-Expedicao-develop/docs_ferramenta/02_Modo_de_Uso_Operador.md).
-- [Referencia tecnica para TI](Yellow_Belt-Expedicao-develop/Yellow_Belt-Expedicao-develop/docs_ferramenta/01_Documentacao_Tecnica.md).
+Abrir/publicar o PBIP exige Power BI Desktop compativel em Windows e acessos corporativos. Atualizacao dos dados depende de dataflows e SharePoint; o projeto textual nao e um snapshot de dados nem um export de Power Automate.
 
-Dados de notas fiscais, chaves, CNPJ, PDFs e identificadores internos devem ser tratados conforme as regras corporativas de acesso. Nao anexar credenciais ou amostras reais a chamados publicos.
+Nao versionar caches `.pbi/cache.abf`, `.pbi/localSettings.json`, credenciais, dados fiscais ou configuracoes locais.

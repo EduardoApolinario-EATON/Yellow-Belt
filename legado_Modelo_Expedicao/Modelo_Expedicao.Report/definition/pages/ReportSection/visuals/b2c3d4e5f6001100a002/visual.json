@@ -1,0 +1,57 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "b2c3d4e5f6001100a002",
+  "position": {
+    "x": 15.950155763239875,
+    "y": 0,
+    "z": 2000,
+    "height": 109.65732087227414,
+    "width": 219.31464174454828,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "NotasFiscais"
+                    }
+                  },
+                  "Property": "APTA"
+                }
+              },
+              "queryRef": "NotasFiscais.APTA",
+              "nativeQueryRef": "APTA",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "b948719da81975dab616",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "NotasFiscais"
+              }
+            },
+            "Property": "APTA"
+          }
+        },
+        "type": "Categorical"
+      }
+    ]
+  }
+}

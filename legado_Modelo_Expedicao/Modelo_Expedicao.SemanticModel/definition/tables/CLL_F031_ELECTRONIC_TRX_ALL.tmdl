@@ -1,0 +1,45 @@
+table CLL_F031_ELECTRONIC_TRX_ALL
+	lineageTag: exp-cll-f031-electronic-trx-all
+
+	column ELECTRONIC_TRX_ID
+		dataType: string
+		lineageTag: exp-cllf031-electronic-trx-id
+		summarizeBy: none
+		sourceColumn: ELECTRONIC_TRX_ID
+
+	column CUSTOMER_TRX_ID
+		dataType: string
+		lineageTag: exp-cllf031-customer-trx-id
+		summarizeBy: none
+		sourceColumn: CUSTOMER_TRX_ID
+
+	column STATUS
+		dataType: string
+		lineageTag: exp-cllf031-status
+		summarizeBy: none
+		sourceColumn: STATUS
+
+	column ATTRIBUTE2
+		dataType: string
+		lineageTag: exp-cllf031-attribute2
+		summarizeBy: none
+		sourceColumn: ATTRIBUTE2
+
+	column LAST_UPDATE_DATE
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: exp-cllf031-last-update-date
+		summarizeBy: none
+		sourceColumn: LAST_UPDATE_DATE
+
+	partition CLL_F031_ELECTRONIC_TRX_ALL-Partition = m
+		mode: import
+		source =
+				let
+					Source = PowerBI.Dataflows(null),
+					Workspace = Source{[workspaceId=#"WorkspaceId"]}[Data],
+					Dataflow = Workspace{[dataflowName="BRZ_ORACLE_CLL_TXN"]}[Data],
+					Entity = Dataflow{[entity="CLL_F031_ELECTRONIC_TRX_ALL"]}[Data]
+				in
+					Entity
+

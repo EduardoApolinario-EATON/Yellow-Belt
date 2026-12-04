@@ -1,0 +1,32 @@
+table AR_VAT_TAX_ALL_B
+	lineageTag: exp-ar-vat-tax-all-b
+
+	column VAT_TAX_ID
+		dataType: string
+		lineageTag: exp-avt-vat-tax-id
+		summarizeBy: none
+		sourceColumn: VAT_TAX_ID
+
+	column TAX_CODE
+		dataType: string
+		lineageTag: exp-avt-tax-code
+		summarizeBy: none
+		sourceColumn: TAX_CODE
+
+	column TAX_RATE
+		dataType: double
+		lineageTag: exp-avt-tax-rate
+		summarizeBy: none
+		sourceColumn: TAX_RATE
+
+	partition AR_VAT_TAX_ALL_B-Partition = m
+		mode: import
+		source =
+				let
+					Source = PowerBI.Dataflows(null),
+					Workspace = Source{[workspaceId=#"WorkspaceId"]}[Data],
+					Dataflow = Workspace{[dataflowName="BRZ_ORACLE_AR_MST"]}[Data],
+					Entity = Dataflow{[entity="AR_VAT_TAX_ALL_B"]}[Data]
+				in
+					Entity
+
