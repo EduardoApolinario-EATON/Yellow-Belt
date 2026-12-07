@@ -1,0 +1,36 @@
+table WSH_DELIVERY_ASSIGNMENTS
+	lineageTag: exp-wsh-delivery-assignments
+
+	column DELIVERY_ASSIGNMENT_ID
+		dataType: string
+		lineageTag: exp-wda-delivery-assignment-id
+		summarizeBy: none
+		sourceColumn: DELIVERY_ASSIGNMENT_ID
+
+	column DELIVERY_DETAIL_ID
+		dataType: string
+		lineageTag: exp-wda-delivery-detail-id
+		summarizeBy: none
+		sourceColumn: DELIVERY_DETAIL_ID
+
+	column DELIVERY_ID
+		dataType: string
+		lineageTag: exp-wda-delivery-id
+		summarizeBy: none
+		sourceColumn: DELIVERY_ID
+
+	partition WSH_DELIVERY_ASSIGNMENTS-Partition = m
+		mode: import
+		source =
+				let
+					Source = PowerBI.Dataflows(null),
+					Workspace = Source{[workspaceId=#"WorkspaceId"]}[Data],
+					Dataflow = Workspace{[dataflowName="BRZ_ORACLE_WSH_DOC"]}[Data],
+					Entity = Dataflow{[entity="WSH_DELIVERY_ASSIGNMENTS"]}[Data],
+					Cutoff = Date.AddDays(Date.From(DateTime.LocalNow()), -45),
+					Recent = Table.SelectRows(Entity, each [LAST_UPDATE_DATE] <> null and Date.From([LAST_UPDATE_DATE]) >= Cutoff),
+					// dedup: WSH_DOC une tiers (CUR+HST+ARCH) sem deduplicar; o par detalhe-entrega repete na fronteira
+					Deduped = Table.Distinct(Recent, {"DELIVERY_DETAIL_ID", "DELIVERY_ID"})
+				in
+					Deduped
+

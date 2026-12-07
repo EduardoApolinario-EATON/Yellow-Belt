@@ -1,0 +1,1182 @@
+table RA_CUSTOMER_TRX_ALL
+	lineageTag: exp-ra-customer-trx-all
+
+	column CUSTOMER_TRX_ID
+		dataType: string
+		lineageTag: exp-ractrx-customer-trx-id
+		summarizeBy: none
+		sourceColumn: CUSTOMER_TRX_ID
+
+	column TRX_NUMBER
+		dataType: string
+		lineageTag: exp-ractrx-trx-number
+		summarizeBy: none
+		sourceColumn: TRX_NUMBER
+
+	column TRX_DATE
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: exp-ractrx-trx-date
+		summarizeBy: none
+		sourceColumn: TRX_DATE
+
+		variation Variation
+			isDefault
+			relationship: d74a88bb-e7a0-4a78-b6c9-751b4c58b7f0
+			defaultHierarchy: LocalDateTable_75b1a6bd-69bb-4190-97c4-4ae97685a9fc.'Jerarquía de fechas'
+
+	column CT_REFERENCE
+		dataType: string
+		lineageTag: exp-ractrx-ct-reference
+		summarizeBy: none
+		sourceColumn: CT_REFERENCE
+
+	column CUST_TRX_TYPE_ID
+		dataType: string
+		lineageTag: exp-ractrx-cust-trx-type-id
+		summarizeBy: none
+		sourceColumn: CUST_TRX_TYPE_ID
+
+	column BATCH_SOURCE_ID
+		dataType: string
+		lineageTag: exp-ractrx-batch-source-id
+		summarizeBy: none
+		sourceColumn: BATCH_SOURCE_ID
+
+	column SHIP_TO_SITE_USE_ID
+		dataType: string
+		lineageTag: exp-ractrx-ship-to-site-use-id
+		summarizeBy: none
+		sourceColumn: SHIP_TO_SITE_USE_ID
+
+	column BILL_TO_SITE_USE_ID
+		dataType: string
+		lineageTag: exp-ractrx-bill-to-site-use-id
+		summarizeBy: none
+		sourceColumn: BILL_TO_SITE_USE_ID
+
+	column SOLD_TO_CUSTOMER_ID
+		dataType: string
+		lineageTag: exp-ractrx-sold-to-customer-id
+		summarizeBy: none
+		sourceColumn: SOLD_TO_CUSTOMER_ID
+
+	column ORG_ID
+		dataType: string
+		lineageTag: exp-ractrx-org-id
+		summarizeBy: none
+		sourceColumn: ORG_ID
+
+	column COMPLETE_FLAG
+		dataType: string
+		lineageTag: exp-ractrx-complete-flag
+		summarizeBy: none
+		sourceColumn: COMPLETE_FLAG
+
+	column SHIP_VIA
+		dataType: string
+		lineageTag: exp-ractrx-ship-via
+		summarizeBy: none
+		sourceColumn: SHIP_VIA
+
+	column INTERFACE_HEADER_ATTRIBUTE10
+		dataType: string
+		lineageTag: exp-ractrx-iha10
+		summarizeBy: none
+		sourceColumn: INTERFACE_HEADER_ATTRIBUTE10
+
+	column INTERFACE_HEADER_ATTRIBUTE14
+		dataType: string
+		lineageTag: exp-ractrx-iha14
+		summarizeBy: none
+		sourceColumn: INTERFACE_HEADER_ATTRIBUTE14
+
+	column LAST_UPDATE_DATE
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: exp-ractrx-last-update-date
+		summarizeBy: none
+		sourceColumn: LAST_UPDATE_DATE
+
+		variation Variation
+			isDefault
+			relationship: b7abde27-5676-43b7-bdf1-b5ba1780b2af
+			defaultHierarchy: LocalDateTable_0d6ef053-9b7e-4051-9f48-3c19aa769754.'Jerarquía de fechas'
+
+	column LAST_UPDATED_BY
+		dataType: string
+		lineageTag: ee8e6613-c0f5-4f69-8986-926901c8193d
+		summarizeBy: none
+		sourceColumn: LAST_UPDATED_BY
+
+		annotation SummarizationSetBy = Automatic
+
+	column CREATION_DATE
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: b3bd7490-089b-4dbe-b2a5-df6211dfb1df
+		summarizeBy: none
+		sourceColumn: CREATION_DATE
+
+		variation Variation
+			isDefault
+			relationship: 8bd55e53-f573-4664-9d2c-2994d76d9a60
+			defaultHierarchy: LocalDateTable_3e75db8f-ad0f-48cc-be67-8b67c1757806.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+	column CREATED_BY
+		dataType: string
+		lineageTag: b13c4ee4-9982-439f-a503-b52356886b05
+		summarizeBy: none
+		sourceColumn: CREATED_BY
+
+		annotation SummarizationSetBy = Automatic
+
+	column LAST_UPDATE_LOGIN
+		dataType: string
+		lineageTag: d5ba6ba4-6b11-4043-980a-af35ee97a1b8
+		summarizeBy: none
+		sourceColumn: LAST_UPDATE_LOGIN
+
+		annotation SummarizationSetBy = Automatic
+
+	column SET_OF_BOOKS_ID
+		dataType: string
+		lineageTag: 71d5363b-8140-49a1-9cbb-8c308834387b
+		summarizeBy: none
+		sourceColumn: SET_OF_BOOKS_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column BILL_TO_CONTACT_ID
+		dataType: string
+		lineageTag: e981be4e-e762-4289-b3ab-2f60e5fe0872
+		summarizeBy: none
+		sourceColumn: BILL_TO_CONTACT_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column BATCH_ID
+		dataType: string
+		lineageTag: 3ae03e2b-3e7b-4e29-9b2c-ad9ae83d189b
+		summarizeBy: none
+		sourceColumn: BATCH_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column REASON_CODE
+		dataType: string
+		lineageTag: 12251644-2138-4c80-b035-c7bfc7207b0b
+		summarizeBy: none
+		sourceColumn: REASON_CODE
+
+		annotation SummarizationSetBy = Automatic
+
+	column SOLD_TO_CONTACT_ID
+		dataType: string
+		lineageTag: 6fe9d38c-66a1-4fc3-994a-fc83a787c5c3
+		summarizeBy: none
+		sourceColumn: SOLD_TO_CONTACT_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column SOLD_TO_SITE_USE_ID
+		dataType: string
+		lineageTag: baf1e81a-0abe-43e8-92c8-9e55f0bde176
+		summarizeBy: none
+		sourceColumn: SOLD_TO_SITE_USE_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column BILL_TO_CUSTOMER_ID
+		dataType: string
+		lineageTag: 31d38c02-dbd1-49a1-9d4d-51b038edab41
+		summarizeBy: none
+		sourceColumn: BILL_TO_CUSTOMER_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column SHIP_TO_CUSTOMER_ID
+		dataType: string
+		lineageTag: bf3a4698-e0dc-4a6c-97fd-8578338fc832
+		summarizeBy: none
+		sourceColumn: SHIP_TO_CUSTOMER_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column SHIP_TO_CONTACT_ID
+		dataType: string
+		lineageTag: c9de0eaf-c207-47c8-a2fb-c3eba4ecd2ca
+		summarizeBy: none
+		sourceColumn: SHIP_TO_CONTACT_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column SHIPMENT_ID
+		dataType: string
+		lineageTag: adb87ac0-1b15-45f6-9029-8da87ed117f7
+		summarizeBy: none
+		sourceColumn: SHIPMENT_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column REMIT_TO_ADDRESS_ID
+		dataType: string
+		lineageTag: 9ef60601-3001-4ea7-a4e1-dd6f1ae613ca
+		summarizeBy: none
+		sourceColumn: REMIT_TO_ADDRESS_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column TERM_ID
+		dataType: string
+		lineageTag: f5282bf4-22a7-475a-93b0-599c3050ce32
+		summarizeBy: none
+		sourceColumn: TERM_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column TERM_DUE_DATE
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 8ce66770-7fd5-4065-9bab-cc82e8e4cf14
+		summarizeBy: none
+		sourceColumn: TERM_DUE_DATE
+
+		variation Variation
+			isDefault
+			relationship: eeb91416-e718-42d2-adeb-8fa33d85644d
+			defaultHierarchy: LocalDateTable_d0e3af8a-84e8-4603-af8b-4e48cb004a20.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+	column PREVIOUS_CUSTOMER_TRX_ID
+		dataType: string
+		lineageTag: e417231f-1365-422e-96b0-f7b7d20f19a5
+		summarizeBy: none
+		sourceColumn: PREVIOUS_CUSTOMER_TRX_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column PRIMARY_SALESREP_ID
+		dataType: string
+		lineageTag: 8748b9b7-5c5d-4699-a03d-b439f44e20d3
+		summarizeBy: none
+		sourceColumn: PRIMARY_SALESREP_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column PRINTING_ORIGINAL_DATE
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: b2264cd1-a189-455e-907c-d1e02ea97a1c
+		summarizeBy: none
+		sourceColumn: PRINTING_ORIGINAL_DATE
+
+		variation Variation
+			isDefault
+			relationship: 14191b2d-524d-4c82-bf8d-784d2e0a91b6
+			defaultHierarchy: LocalDateTable_2878453c-eb4a-462c-a0a9-7912c25add6d.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+	column PRINTING_LAST_PRINTED
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 9ef5870a-dfb0-43a2-ad48-8f23703da7c0
+		summarizeBy: none
+		sourceColumn: PRINTING_LAST_PRINTED
+
+		variation Variation
+			isDefault
+			relationship: ee660e29-5263-4740-a2c6-030e850c3956
+			defaultHierarchy: LocalDateTable_dc3ca177-984f-47bb-820d-65c919769209.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+	column PRINTING_OPTION
+		dataType: string
+		lineageTag: a8898d2f-6af6-4108-949d-47d29a0edb6f
+		summarizeBy: none
+		sourceColumn: PRINTING_OPTION
+
+		annotation SummarizationSetBy = Automatic
+
+	column PRINTING_COUNT
+		dataType: int64
+		formatString: 0
+		lineageTag: 113b308d-e6b1-42fe-b72f-1da9768f11fe
+		summarizeBy: sum
+		sourceColumn: PRINTING_COUNT
+
+		annotation SummarizationSetBy = Automatic
+
+	column PRINTING_PENDING
+		dataType: string
+		lineageTag: 85a64634-6acc-4a3e-8513-faf5a8182c3e
+		summarizeBy: none
+		sourceColumn: PRINTING_PENDING
+
+		annotation SummarizationSetBy = Automatic
+
+	column PURCHASE_ORDER
+		dataType: string
+		lineageTag: e8f137f9-7d83-42e1-82bc-37c060de354b
+		summarizeBy: none
+		sourceColumn: PURCHASE_ORDER
+
+		annotation SummarizationSetBy = Automatic
+
+	column PURCHASE_ORDER_REVISION
+		dataType: string
+		lineageTag: 5aafe423-f241-4c12-87c0-2b64e0c7d3ad
+		summarizeBy: none
+		sourceColumn: PURCHASE_ORDER_REVISION
+
+		annotation SummarizationSetBy = Automatic
+
+	column PURCHASE_ORDER_DATE
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 0dcc5cd2-9e41-4472-a1f3-d50ea9eea6f6
+		summarizeBy: none
+		sourceColumn: PURCHASE_ORDER_DATE
+
+		variation Variation
+			isDefault
+			relationship: cb3d1496-3ab6-467b-b1f4-ae962e25cccd
+			defaultHierarchy: LocalDateTable_18473392-beb2-402a-b49d-481a20b2da35.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+	column CUSTOMER_REFERENCE
+		dataType: string
+		lineageTag: d0185b08-15c7-4a9e-a1ae-79646c768be3
+		summarizeBy: none
+		sourceColumn: CUSTOMER_REFERENCE
+
+		annotation SummarizationSetBy = Automatic
+
+	column CUSTOMER_REFERENCE_DATE
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 482988e3-0846-4451-bd4e-f6d46b062a87
+		summarizeBy: none
+		sourceColumn: CUSTOMER_REFERENCE_DATE
+
+		variation Variation
+			isDefault
+			relationship: 463134ea-a615-45b2-8bcb-a3e0859e9981
+			defaultHierarchy: LocalDateTable_4152ecfe-e15e-4ab1-9b0b-b8d0fb216cad.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+	column COMMENTS
+		dataType: string
+		lineageTag: 46b4aaff-da26-4836-81ce-bf7abf7aaf99
+		summarizeBy: none
+		sourceColumn: COMMENTS
+
+		annotation SummarizationSetBy = Automatic
+
+	column INTERNAL_NOTES
+		dataType: string
+		lineageTag: e0b02f09-9f5b-4dc2-9007-66fc42fabdf8
+		summarizeBy: none
+		sourceColumn: INTERNAL_NOTES
+
+		annotation SummarizationSetBy = Automatic
+
+	column EXCHANGE_RATE_TYPE
+		dataType: string
+		lineageTag: b72a9368-1138-43f7-9ce8-b3a6b7861be2
+		summarizeBy: none
+		sourceColumn: EXCHANGE_RATE_TYPE
+
+		annotation SummarizationSetBy = Automatic
+
+	column EXCHANGE_DATE
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 61bcbf55-1366-4a2c-ae8a-8cdd4aeebfde
+		summarizeBy: none
+		sourceColumn: EXCHANGE_DATE
+
+		variation Variation
+			isDefault
+			relationship: 04780c2d-ec1d-4f20-be30-3f23d8317a68
+			defaultHierarchy: LocalDateTable_ff5d3839-2c4a-4274-ab20-8f8c3862448d.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+	column EXCHANGE_RATE
+		dataType: double
+		lineageTag: fc77c8b9-4e33-4a2b-b7d9-38b18c91f093
+		summarizeBy: sum
+		sourceColumn: EXCHANGE_RATE
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column TERRITORY_ID
+		dataType: string
+		lineageTag: d92b0500-17f3-47ad-867f-24ae76015a14
+		summarizeBy: none
+		sourceColumn: TERRITORY_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column INVOICE_CURRENCY_CODE
+		dataType: string
+		lineageTag: e41cb62f-1f56-4535-af97-4df57776f938
+		summarizeBy: none
+		sourceColumn: INVOICE_CURRENCY_CODE
+
+		annotation SummarizationSetBy = Automatic
+
+	column INITIAL_CUSTOMER_TRX_ID
+		dataType: string
+		lineageTag: 50b4c39f-aa77-4a13-b222-360b52936998
+		summarizeBy: none
+		sourceColumn: INITIAL_CUSTOMER_TRX_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column AGREEMENT_ID
+		dataType: string
+		lineageTag: f0331e3d-d321-40ad-baf9-ac5a934101ba
+		summarizeBy: none
+		sourceColumn: AGREEMENT_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column END_DATE_COMMITMENT
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 2dd5c260-c397-4b46-b9d3-c2710cc0030d
+		summarizeBy: none
+		sourceColumn: END_DATE_COMMITMENT
+
+		variation Variation
+			isDefault
+			relationship: f6a5c28a-b867-4d7e-a974-27dc89b3ee5e
+			defaultHierarchy: LocalDateTable_84430c3a-6702-48f7-a4fc-32bd96e5861b.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+	column START_DATE_COMMITMENT
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 7eb2c366-696f-4f29-9d8d-5b0a044553c3
+		summarizeBy: none
+		sourceColumn: START_DATE_COMMITMENT
+
+		variation Variation
+			isDefault
+			relationship: 00b253e9-1e6a-4836-97ec-79e3498b5ef7
+			defaultHierarchy: LocalDateTable_38bd9e52-7077-4d82-8886-a01016f93486.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+	column LAST_PRINTED_SEQUENCE_NUM
+		dataType: int64
+		formatString: 0
+		lineageTag: e9dcf687-57b8-477a-aad0-663d6da1ca11
+		summarizeBy: sum
+		sourceColumn: LAST_PRINTED_SEQUENCE_NUM
+
+		annotation SummarizationSetBy = Automatic
+
+	column ORIG_SYSTEM_BATCH_NAME
+		dataType: string
+		lineageTag: 0d233f4e-a8ab-4dfd-854c-003cf2e19b8d
+		summarizeBy: none
+		sourceColumn: ORIG_SYSTEM_BATCH_NAME
+
+		annotation SummarizationSetBy = Automatic
+
+	column POST_REQUEST_ID
+		dataType: string
+		lineageTag: 5bdc3acd-11e2-4dd7-8420-3f3b57d91ddd
+		summarizeBy: none
+		sourceColumn: POST_REQUEST_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column PROGRAM_UPDATE_DATE
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: bbba6e0e-f2f2-4cf5-96f2-c5f4a962c690
+		summarizeBy: none
+		sourceColumn: PROGRAM_UPDATE_DATE
+
+		variation Variation
+			isDefault
+			relationship: 6ef7f18b-1859-4a07-9674-2b1082d6e2aa
+			defaultHierarchy: LocalDateTable_779fb8ca-c02b-48d4-9948-18b4d27025bc.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+	column FINANCE_CHARGES
+		dataType: string
+		lineageTag: c0c90574-85d6-4e59-9be6-8e35bb29860d
+		summarizeBy: none
+		sourceColumn: FINANCE_CHARGES
+
+		annotation SummarizationSetBy = Automatic
+
+	column POSTING_CONTROL_ID
+		dataType: string
+		lineageTag: f83404a2-c58f-49cb-8d1c-9885e7c3857c
+		summarizeBy: none
+		sourceColumn: POSTING_CONTROL_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column BILL_TO_ADDRESS_ID
+		dataType: string
+		lineageTag: 31926e82-87f1-44a8-8193-95e2e480b00a
+		summarizeBy: none
+		sourceColumn: BILL_TO_ADDRESS_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column RA_POST_LOOP_NUMBER
+		dataType: int64
+		formatString: 0
+		lineageTag: d11df017-30d1-4e0e-985f-7065fa20d284
+		summarizeBy: sum
+		sourceColumn: RA_POST_LOOP_NUMBER
+
+		annotation SummarizationSetBy = Automatic
+
+	column SHIP_TO_ADDRESS_ID
+		dataType: string
+		lineageTag: cfa0b089-bfe0-4589-8bc0-35fbbd6cae77
+		summarizeBy: none
+		sourceColumn: SHIP_TO_ADDRESS_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column CREDIT_METHOD_FOR_RULES
+		dataType: string
+		lineageTag: 3ac7aa23-e55b-48ed-b706-4124a334a792
+		summarizeBy: none
+		sourceColumn: CREDIT_METHOD_FOR_RULES
+
+		annotation SummarizationSetBy = Automatic
+
+	column CREDIT_METHOD_FOR_INSTALLMENTS
+		dataType: string
+		lineageTag: 321a51ab-b568-4af9-8de0-989c01754fdf
+		summarizeBy: none
+		sourceColumn: CREDIT_METHOD_FOR_INSTALLMENTS
+
+		annotation SummarizationSetBy = Automatic
+
+	column RECEIPT_METHOD_ID
+		dataType: string
+		lineageTag: 2238a41b-6db5-46e4-b083-bbe6fd7c5569
+		summarizeBy: none
+		sourceColumn: RECEIPT_METHOD_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column RELATED_CUSTOMER_TRX_ID
+		dataType: string
+		lineageTag: b1bccf21-93f3-456b-998f-831fbda2ff50
+		summarizeBy: none
+		sourceColumn: RELATED_CUSTOMER_TRX_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column INVOICING_RULE_ID
+		dataType: string
+		lineageTag: 89ee7a6c-9793-4346-8e6e-04b7681f3cf0
+		summarizeBy: none
+		sourceColumn: INVOICING_RULE_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column SHIP_DATE_ACTUAL
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: b570d369-b615-492a-9cfa-43c842fe8379
+		summarizeBy: none
+		sourceColumn: SHIP_DATE_ACTUAL
+
+		variation Variation
+			isDefault
+			relationship: 9200eaef-5eda-4da8-b72e-5cfeacc1aa5f
+			defaultHierarchy: LocalDateTable_9bb9c772-ab42-4a6e-bb18-1c82786a5856.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+	column WAYBILL_NUMBER
+		dataType: string
+		lineageTag: 49b078df-735d-4d55-bf20-02372b23d450
+		summarizeBy: none
+		sourceColumn: WAYBILL_NUMBER
+
+		annotation SummarizationSetBy = Automatic
+
+	column FOB_POINT
+		dataType: string
+		lineageTag: 8b95429a-550a-48ec-be11-167c5fcbfb81
+		summarizeBy: none
+		sourceColumn: FOB_POINT
+
+		annotation SummarizationSetBy = Automatic
+
+	column CUSTOMER_BANK_ACCOUNT_ID
+		dataType: string
+		lineageTag: c668a32b-8c9b-4683-b93e-7b1d54b4ec94
+		summarizeBy: none
+		sourceColumn: CUSTOMER_BANK_ACCOUNT_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column INTERFACE_HEADER_ATTRIBUTE1
+		dataType: string
+		lineageTag: 65e1254a-6854-4472-a764-86921074d8da
+		summarizeBy: none
+		sourceColumn: INTERFACE_HEADER_ATTRIBUTE1
+
+		annotation SummarizationSetBy = Automatic
+
+	column INTERFACE_HEADER_ATTRIBUTE2
+		dataType: string
+		lineageTag: c904e8d8-aefa-4b75-85d1-ff3a340a434f
+		summarizeBy: none
+		sourceColumn: INTERFACE_HEADER_ATTRIBUTE2
+
+		annotation SummarizationSetBy = Automatic
+
+	column INTERFACE_HEADER_ATTRIBUTE3
+		dataType: string
+		lineageTag: 85f6a559-99ed-44cb-a6fd-683b791fde72
+		summarizeBy: none
+		sourceColumn: INTERFACE_HEADER_ATTRIBUTE3
+
+		annotation SummarizationSetBy = Automatic
+
+	column INTERFACE_HEADER_ATTRIBUTE4
+		dataType: string
+		lineageTag: 30465731-f155-455e-ba95-898bfd8a228c
+		summarizeBy: none
+		sourceColumn: INTERFACE_HEADER_ATTRIBUTE4
+
+		annotation SummarizationSetBy = Automatic
+
+	column INTERFACE_HEADER_ATTRIBUTE5
+		dataType: string
+		lineageTag: c4e6008e-6b66-49fe-8a16-f4d1a77a95be
+		summarizeBy: none
+		sourceColumn: INTERFACE_HEADER_ATTRIBUTE5
+
+		annotation SummarizationSetBy = Automatic
+
+	column INTERFACE_HEADER_ATTRIBUTE6
+		dataType: string
+		lineageTag: aed40238-0c1c-4834-9e90-a407e74ddb98
+		summarizeBy: none
+		sourceColumn: INTERFACE_HEADER_ATTRIBUTE6
+
+		annotation SummarizationSetBy = Automatic
+
+	column INTERFACE_HEADER_ATTRIBUTE7
+		dataType: string
+		lineageTag: 7ba07eba-a0c2-4616-9769-deddaeda057e
+		summarizeBy: none
+		sourceColumn: INTERFACE_HEADER_ATTRIBUTE7
+
+		annotation SummarizationSetBy = Automatic
+
+	column INTERFACE_HEADER_ATTRIBUTE8
+		dataType: string
+		lineageTag: 05fd089d-a501-4f92-9770-c331f9a57db8
+		summarizeBy: none
+		sourceColumn: INTERFACE_HEADER_ATTRIBUTE8
+
+		annotation SummarizationSetBy = Automatic
+
+	column INTERFACE_HEADER_CONTEXT
+		dataType: string
+		lineageTag: 34841e1c-3641-4772-98bf-3aca180f5c56
+		summarizeBy: none
+		sourceColumn: INTERFACE_HEADER_CONTEXT
+
+		annotation SummarizationSetBy = Automatic
+
+	column DEFAULT_USSGL_TRX_CODE_CONTEXT
+		dataType: string
+		lineageTag: f7742edb-3bf4-40a6-bb91-69ab77f1a364
+		summarizeBy: none
+		sourceColumn: DEFAULT_USSGL_TRX_CODE_CONTEXT
+
+		annotation SummarizationSetBy = Automatic
+
+	column INTERFACE_HEADER_ATTRIBUTE11
+		dataType: string
+		lineageTag: 627833bc-a6d4-42e0-babb-a5d938007815
+		summarizeBy: none
+		sourceColumn: INTERFACE_HEADER_ATTRIBUTE11
+
+		annotation SummarizationSetBy = Automatic
+
+	column INTERFACE_HEADER_ATTRIBUTE12
+		dataType: string
+		lineageTag: 3aa6e16a-2ab0-4e41-bbc4-86d4f907e6cd
+		summarizeBy: none
+		sourceColumn: INTERFACE_HEADER_ATTRIBUTE12
+
+		annotation SummarizationSetBy = Automatic
+
+	column INTERFACE_HEADER_ATTRIBUTE13
+		dataType: string
+		lineageTag: 262fae1d-8b99-4ca7-bae6-296a02c2b044
+		summarizeBy: none
+		sourceColumn: INTERFACE_HEADER_ATTRIBUTE13
+
+		annotation SummarizationSetBy = Automatic
+
+	column INTERFACE_HEADER_ATTRIBUTE15
+		dataType: string
+		lineageTag: 08aac7a2-5086-42dd-ab6a-a7594a0f84be
+		summarizeBy: none
+		sourceColumn: INTERFACE_HEADER_ATTRIBUTE15
+
+		annotation SummarizationSetBy = Automatic
+
+	column INTERFACE_HEADER_ATTRIBUTE9
+		dataType: string
+		lineageTag: 06665dff-71d6-42b7-9a85-858e893215e9
+		summarizeBy: none
+		sourceColumn: INTERFACE_HEADER_ATTRIBUTE9
+
+		annotation SummarizationSetBy = Automatic
+
+	column DEFAULT_USSGL_TRANSACTION_CODE
+		dataType: string
+		lineageTag: f26c129c-2c7c-4071-9308-d96e896a78d9
+		summarizeBy: none
+		sourceColumn: DEFAULT_USSGL_TRANSACTION_CODE
+
+		annotation SummarizationSetBy = Automatic
+
+	column RECURRED_FROM_TRX_NUMBER
+		dataType: string
+		lineageTag: d64d7906-be91-434c-8a1f-d8452993c4df
+		summarizeBy: none
+		sourceColumn: RECURRED_FROM_TRX_NUMBER
+
+		annotation SummarizationSetBy = Automatic
+
+	column STATUS_TRX
+		dataType: string
+		lineageTag: d5d21550-dbcd-4406-969a-c8aca7d646e1
+		summarizeBy: none
+		sourceColumn: STATUS_TRX
+
+		annotation SummarizationSetBy = Automatic
+
+	column DOC_SEQUENCE_ID
+		dataType: string
+		lineageTag: e1d167a2-7f49-4b6d-8f7c-ee10b40fb481
+		summarizeBy: none
+		sourceColumn: DOC_SEQUENCE_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column DOC_SEQUENCE_VALUE
+		dataType: int64
+		formatString: 0
+		lineageTag: f085b140-adda-4607-8a0d-4196c13e77a8
+		summarizeBy: sum
+		sourceColumn: DOC_SEQUENCE_VALUE
+
+		annotation SummarizationSetBy = Automatic
+
+	column PAYING_CUSTOMER_ID
+		dataType: string
+		lineageTag: 0d571359-f5a4-45ce-8b51-32558a0cff23
+		summarizeBy: none
+		sourceColumn: PAYING_CUSTOMER_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column PAYING_SITE_USE_ID
+		dataType: string
+		lineageTag: a6e15f81-6926-456d-9469-ed65809cb922
+		summarizeBy: none
+		sourceColumn: PAYING_SITE_USE_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column RELATED_BATCH_SOURCE_ID
+		dataType: string
+		lineageTag: 468e3c05-1db2-42ab-942c-e891807ca1db
+		summarizeBy: none
+		sourceColumn: RELATED_BATCH_SOURCE_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column DEFAULT_TAX_EXEMPT_FLAG
+		dataType: string
+		lineageTag: f10f9e2d-7b02-4a52-8de5-0d952a468116
+		summarizeBy: none
+		sourceColumn: DEFAULT_TAX_EXEMPT_FLAG
+
+		annotation SummarizationSetBy = Automatic
+
+	column CREATED_FROM
+		dataType: string
+		lineageTag: ab15612c-a3de-49e0-9153-fe06eb44d2d1
+		summarizeBy: none
+		sourceColumn: CREATED_FROM
+
+		annotation SummarizationSetBy = Automatic
+
+	column EDI_PROCESSED_FLAG
+		dataType: string
+		lineageTag: 5ebf010c-b1e2-4df3-94e4-18fe74a38b0e
+		summarizeBy: none
+		sourceColumn: EDI_PROCESSED_FLAG
+
+		annotation SummarizationSetBy = Automatic
+
+	column EDI_PROCESSED_STATUS
+		dataType: string
+		lineageTag: 373dc4bd-2a3d-42ba-b2d1-d9f213492786
+		summarizeBy: none
+		sourceColumn: EDI_PROCESSED_STATUS
+
+		annotation SummarizationSetBy = Automatic
+
+	column MRC_EXCHANGE_RATE_TYPE
+		dataType: string
+		lineageTag: ddbf69be-7d08-4ba3-bc16-63c656eeb265
+		summarizeBy: none
+		sourceColumn: MRC_EXCHANGE_RATE_TYPE
+
+		annotation SummarizationSetBy = Automatic
+
+	column MRC_EXCHANGE_DATE
+		dataType: string
+		lineageTag: 5ec8a857-18f5-4050-880d-199156eb5301
+		summarizeBy: none
+		sourceColumn: MRC_EXCHANGE_DATE
+
+		annotation SummarizationSetBy = Automatic
+
+	column MRC_EXCHANGE_RATE
+		dataType: string
+		lineageTag: b0c57313-2998-4cc1-8225-91747b6fa8e8
+		summarizeBy: none
+		sourceColumn: MRC_EXCHANGE_RATE
+
+		annotation SummarizationSetBy = Automatic
+
+	column PAYMENT_SERVER_ORDER_NUM
+		dataType: string
+		lineageTag: 66d28ec5-bdc3-4c25-8a76-e0ea767cbbbe
+		summarizeBy: none
+		sourceColumn: PAYMENT_SERVER_ORDER_NUM
+
+		annotation SummarizationSetBy = Automatic
+
+	column APPROVAL_CODE
+		dataType: string
+		lineageTag: f301a1f6-6ba7-426a-a0c9-4c2f2761c63f
+		summarizeBy: none
+		sourceColumn: APPROVAL_CODE
+
+		annotation SummarizationSetBy = Automatic
+
+	column ADDRESS_VERIFICATION_CODE
+		dataType: string
+		lineageTag: bba4ec87-98a5-47dc-8e03-f8aefa7ebfab
+		summarizeBy: none
+		sourceColumn: ADDRESS_VERIFICATION_CODE
+
+		annotation SummarizationSetBy = Automatic
+
+	column OLD_TRX_NUMBER
+		dataType: string
+		lineageTag: 713f8d9b-5e9c-4a84-bc1d-1a0715fea9ec
+		summarizeBy: none
+		sourceColumn: OLD_TRX_NUMBER
+
+		annotation SummarizationSetBy = Automatic
+
+	column BR_AMOUNT
+		dataType: double
+		lineageTag: d12431a5-4582-40ec-8816-a5969aa553de
+		summarizeBy: sum
+		sourceColumn: BR_AMOUNT
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column BR_UNPAID_FLAG
+		dataType: string
+		lineageTag: 7b6e1430-7ff0-4ebd-a601-a65d4c1f8b9e
+		summarizeBy: none
+		sourceColumn: BR_UNPAID_FLAG
+
+		annotation SummarizationSetBy = Automatic
+
+	column BR_ON_HOLD_FLAG
+		dataType: string
+		lineageTag: 420916bc-597f-47db-9139-3def9b2999e4
+		summarizeBy: none
+		sourceColumn: BR_ON_HOLD_FLAG
+
+		annotation SummarizationSetBy = Automatic
+
+	column DRAWEE_ID
+		dataType: string
+		lineageTag: 907fef9c-e2a2-48f3-a51a-d8a74761bfe7
+		summarizeBy: none
+		sourceColumn: DRAWEE_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column DRAWEE_CONTACT_ID
+		dataType: string
+		lineageTag: 101d0b35-2405-4f0d-80b7-772f001d60e3
+		summarizeBy: none
+		sourceColumn: DRAWEE_CONTACT_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column DRAWEE_SITE_USE_ID
+		dataType: string
+		lineageTag: d7460067-a8dd-4b4d-9715-7c240c59248b
+		summarizeBy: none
+		sourceColumn: DRAWEE_SITE_USE_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column REMITTANCE_BANK_ACCOUNT_ID
+		dataType: string
+		lineageTag: a965984f-8ae6-4975-8446-1abd9d3ee0e6
+		summarizeBy: none
+		sourceColumn: REMITTANCE_BANK_ACCOUNT_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column OVERRIDE_REMIT_ACCOUNT_FLAG
+		dataType: string
+		lineageTag: 309c989a-348b-4da4-ae09-b12b60a89fc8
+		summarizeBy: none
+		sourceColumn: OVERRIDE_REMIT_ACCOUNT_FLAG
+
+		annotation SummarizationSetBy = Automatic
+
+	column DRAWEE_BANK_ACCOUNT_ID
+		dataType: string
+		lineageTag: 13fc0efa-cae7-4e6f-bb40-52fc90adcb0b
+		summarizeBy: none
+		sourceColumn: DRAWEE_BANK_ACCOUNT_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column SPECIAL_INSTRUCTIONS
+		dataType: string
+		lineageTag: 314c0a90-07e1-4348-9777-852482268f2d
+		summarizeBy: none
+		sourceColumn: SPECIAL_INSTRUCTIONS
+
+		annotation SummarizationSetBy = Automatic
+
+	column REMITTANCE_BATCH_ID
+		dataType: string
+		lineageTag: 97f959bb-bdba-4829-b18f-80c00a4105d9
+		summarizeBy: none
+		sourceColumn: REMITTANCE_BATCH_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column PREPAYMENT_FLAG
+		dataType: string
+		lineageTag: 9d3cfbbb-0cb3-45a5-8618-fd768273cd89
+		summarizeBy: none
+		sourceColumn: PREPAYMENT_FLAG
+
+		annotation SummarizationSetBy = Automatic
+
+	column CONTRACT_ID
+		dataType: string
+		lineageTag: a47e32df-6b39-40df-9a40-1548a744af66
+		summarizeBy: none
+		sourceColumn: CONTRACT_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column BILL_TEMPLATE_ID
+		dataType: string
+		lineageTag: 8f1f710b-44d5-4831-8df6-ad146608fd3a
+		summarizeBy: none
+		sourceColumn: BILL_TEMPLATE_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column REVERSED_CASH_RECEIPT_ID
+		dataType: string
+		lineageTag: 1f51201d-2f20-4ecd-89db-53ec3d28cbaa
+		summarizeBy: none
+		sourceColumn: REVERSED_CASH_RECEIPT_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column CC_ERROR_CODE
+		dataType: string
+		lineageTag: 664f0d68-92df-4909-ab18-3fe76b5fe534
+		summarizeBy: none
+		sourceColumn: CC_ERROR_CODE
+
+		annotation SummarizationSetBy = Automatic
+
+	column CC_ERROR_TEXT
+		dataType: string
+		lineageTag: ab783637-e5b6-4177-a436-c0457b724092
+		summarizeBy: none
+		sourceColumn: CC_ERROR_TEXT
+
+		annotation SummarizationSetBy = Automatic
+
+	column CC_ERROR_FLAG
+		dataType: string
+		lineageTag: 8bd6af35-9e48-4368-9281-9f0f9ef173f3
+		summarizeBy: none
+		sourceColumn: CC_ERROR_FLAG
+
+		annotation SummarizationSetBy = Automatic
+
+	column UPGRADE_METHOD
+		dataType: string
+		lineageTag: f4edf2ea-f05d-4091-8b40-325b8a9a67a3
+		summarizeBy: none
+		sourceColumn: UPGRADE_METHOD
+
+		annotation SummarizationSetBy = Automatic
+
+	column LEGAL_ENTITY_ID
+		dataType: string
+		lineageTag: a7780bff-a581-4ade-b489-dd467e851ffd
+		summarizeBy: none
+		sourceColumn: LEGAL_ENTITY_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column REMIT_BANK_ACCT_USE_ID
+		dataType: string
+		lineageTag: 3d4b1891-30cf-48d6-b53d-8c719c57cadc
+		summarizeBy: none
+		sourceColumn: REMIT_BANK_ACCT_USE_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column PAYMENT_TRXN_EXTENSION_ID
+		dataType: string
+		lineageTag: 613d1342-096e-45ba-b478-0eca0711792c
+		summarizeBy: none
+		sourceColumn: PAYMENT_TRXN_EXTENSION_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column AX_ACCOUNTED_FLAG
+		dataType: string
+		lineageTag: f8ebd9af-45df-45fb-9cdc-44fe6eb6a111
+		summarizeBy: none
+		sourceColumn: AX_ACCOUNTED_FLAG
+
+		annotation SummarizationSetBy = Automatic
+
+	column APPLICATION_ID
+		dataType: string
+		lineageTag: 2cb9b78e-ef1c-44b4-9531-fb0d3f45c236
+		summarizeBy: none
+		sourceColumn: APPLICATION_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column PAYMENT_ATTRIBUTES
+		dataType: string
+		lineageTag: 3ab804dc-ffd4-4395-8b94-e3cd552905f7
+		summarizeBy: none
+		sourceColumn: PAYMENT_ATTRIBUTES
+
+		annotation SummarizationSetBy = Automatic
+
+	column BILLING_DATE
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 922c21b6-e0b7-40ec-ae77-5747ec41b7e1
+		summarizeBy: none
+		sourceColumn: BILLING_DATE
+
+		variation Variation
+			isDefault
+			relationship: cd0bae17-87db-4b31-9c5d-1b98f8d3a382
+			defaultHierarchy: LocalDateTable_9efe7eec-dbe1-4051-b4d2-19e0e1ce50e2.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+	column INTEREST_HEADER_ID
+		dataType: string
+		lineageTag: f6573acb-b9c0-4345-aa57-f3a93568a31c
+		summarizeBy: none
+		sourceColumn: INTEREST_HEADER_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column LATE_CHARGES_ASSESSED
+		dataType: string
+		lineageTag: 72e33cc6-49b3-45c3-9e7b-5cd988c40040
+		summarizeBy: none
+		sourceColumn: LATE_CHARGES_ASSESSED
+
+		annotation SummarizationSetBy = Automatic
+
+	column BATCH_SOURCE_KEY
+		dataType: string
+		lineageTag: 104484c0-6eaf-4063-8825-aae804be7313
+		summarizeBy: none
+		sourceColumn: BATCH_SOURCE_KEY
+
+		annotation SummarizationSetBy = Automatic
+
+	column CUST_TRX_TYPE_KEY
+		dataType: string
+		lineageTag: b8211de3-eebf-40bd-8123-aa6cf14f9491
+		summarizeBy: none
+		sourceColumn: CUST_TRX_TYPE_KEY
+
+		annotation SummarizationSetBy = Automatic
+
+	column GLOBAL_ATTRIBUTE19
+		dataType: string
+		lineageTag: eb03968c-b766-4722-b05e-07205011f594
+		summarizeBy: none
+		sourceColumn: GLOBAL_ATTRIBUTE19
+
+		annotation SummarizationSetBy = Automatic
+
+	partition RA_CUSTOMER_TRX_ALL-Partition = m
+		mode: import
+		source =
+				let
+				    Source = PowerBI.Dataflows(null),
+				    Workspace = Source{[workspaceId=#"WorkspaceId"]}[Data],
+				    Dataflow = Workspace{[dataflowName="BRZ_ORACLE_AR_DOC_CUR"]}[Data],
+				    Entity = Dataflow{[entity="RA_CUSTOMER_TRX_ALL"]}[Data]
+				in
+				    Entity
+
+	annotation PBI_ResultType = Table
+

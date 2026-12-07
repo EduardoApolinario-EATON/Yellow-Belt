@@ -1,0 +1,96 @@
+model Model
+	culture: pt-BR
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["WorkspaceId","RA_CUSTOMER_TRX_ALL","RA_CUSTOMER_TRX_LINES_ALL","CLL_F031_ELECTRONIC_TRX_ALL","WSH_DELIVERY_DETAILS","WSH_DELIVERY_ASSIGNMENTS","WSH_NEW_DELIVERIES","RA_CUST_TRX_TYPES_ALL","RA_ADDRESSES_ALL","HZ_CUST_SITE_USES_ALL","HZ_CUST_ACCT_SITES_ALL","HZ_PARTY_SITES","HZ_LOCATIONS","HZ_CUST_ACCOUNTS","HZ_PARTIES","MTL_ITEM_LOCATIONS","MTL_SYSTEM_ITEMS_B","OE_ORDER_LINES_ALL","RA_CUSTOMERS","AR_VAT_TAX_ALL_B","NotasFiscais","Atualizacao","MesmaNF_OutroLocator","RA_BATCH_SOURCES_ALL","NFS_IMPRESSAS","Consulta1"]
+
+annotation PBI_ProTooling = ["DevMode","WebModelingEdit"]
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation __LastRPTime = 134374912956884014
+
+ref table RA_CUSTOMER_TRX_ALL
+ref table RA_CUSTOMER_TRX_LINES_ALL
+ref table CLL_F031_ELECTRONIC_TRX_ALL
+ref table WSH_DELIVERY_DETAILS
+ref table WSH_DELIVERY_ASSIGNMENTS
+ref table WSH_NEW_DELIVERIES
+ref table RA_CUST_TRX_TYPES_ALL
+ref table RA_ADDRESSES_ALL
+ref table HZ_CUST_SITE_USES_ALL
+ref table HZ_CUST_ACCT_SITES_ALL
+ref table HZ_PARTY_SITES
+ref table HZ_LOCATIONS
+ref table HZ_CUST_ACCOUNTS
+ref table HZ_PARTIES
+ref table MTL_ITEM_LOCATIONS
+ref table MTL_SYSTEM_ITEMS_B
+ref table OE_ORDER_LINES_ALL
+ref table RA_CUSTOMERS
+ref table AR_VAT_TAX_ALL_B
+ref table NotasFiscais
+ref table Atualizacao
+ref table MesmaNF_OutroLocator
+ref table RA_BATCH_SOURCES_ALL
+ref table DateTableTemplate_4bbdadf1-71dd-4c3b-a872-896031f71b49
+ref table LocalDateTable_75b1a6bd-69bb-4190-97c4-4ae97685a9fc
+ref table LocalDateTable_0d6ef053-9b7e-4051-9f48-3c19aa769754
+ref table LocalDateTable_4901191a-dfcf-419b-82b2-ee452b20d109
+ref table LocalDateTable_dcfc61c7-bfe5-4165-8953-6079a7c27932
+ref table LocalDateTable_8d5ac244-c7c9-43bc-a6de-00cf6af21fce
+ref table NFS_IMPRESSAS
+ref table LocalDateTable_fd5fda51-169a-49e8-bfa7-d45fbc58a8c4
+ref table LocalDateTable_b07b58e9-e2ff-43f8-bbd3-79fa06ebfba0
+ref table LocalDateTable_0120d059-ae34-49cb-8e14-55df3fef6559
+ref table LocalDateTable_3e75db8f-ad0f-48cc-be67-8b67c1757806
+ref table LocalDateTable_d0e3af8a-84e8-4603-af8b-4e48cb004a20
+ref table LocalDateTable_2878453c-eb4a-462c-a0a9-7912c25add6d
+ref table LocalDateTable_dc3ca177-984f-47bb-820d-65c919769209
+ref table LocalDateTable_18473392-beb2-402a-b49d-481a20b2da35
+ref table LocalDateTable_4152ecfe-e15e-4ab1-9b0b-b8d0fb216cad
+ref table LocalDateTable_ff5d3839-2c4a-4274-ab20-8f8c3862448d
+ref table LocalDateTable_84430c3a-6702-48f7-a4fc-32bd96e5861b
+ref table LocalDateTable_38bd9e52-7077-4d82-8886-a01016f93486
+ref table LocalDateTable_779fb8ca-c02b-48d4-9948-18b4d27025bc
+ref table LocalDateTable_9bb9c772-ab42-4a6e-bb18-1c82786a5856
+ref table LocalDateTable_9efe7eec-dbe1-4051-b4d2-19e0e1ce50e2
+ref table LocalDateTable_aa6caff2-a34f-48ac-924d-00920f079e56
+ref table LocalDateTable_7bfad4f3-23f2-40e1-a552-a6b382b85b21
+ref table LocalDateTable_e1ea40af-032c-4e3e-a02a-1dfbf662b34a
+ref table LocalDateTable_500d2c2c-5e41-4088-a920-f94df22be1af
+ref table LocalDateTable_e97fc735-c8c1-48fd-81ad-12dac5c55bd0
+ref table LocalDateTable_820e277c-317b-4110-9ea1-9f26357a33be
+ref table LocalDateTable_58c14a1d-31d7-476f-aba4-d254b976c86e
+ref table LocalDateTable_d0d3e8bb-a2bd-474b-8b37-3844560cc881
+ref table LocalDateTable_a7b7d259-2ac4-4efb-8edc-761515a8f648
+ref table LocalDateTable_2a34d536-8506-46c4-a974-168cc7998077
+ref table LocalDateTable_de09c252-3a5a-4e12-9711-f8511bdcc04e
+ref table LocalDateTable_9eaae40a-7899-49db-9051-0446fd15d3e6
+ref table LocalDateTable_f0c6b40d-d491-4504-8064-598f760dd0b7
+ref table LocalDateTable_60ae58b8-4d25-401a-809c-9795292a7956
+ref table LocalDateTable_0931f4ba-f9a8-4374-ac60-b03abf57a344
+ref table LocalDateTable_fd9e38a6-4188-4630-9f48-368492e6fcf2
+ref table LocalDateTable_a9ccf52f-f764-4925-9cfa-5e274930c014
+ref table LocalDateTable_bd369015-6a85-41f1-8447-4dc09ed96c0d
+ref table LocalDateTable_6807578a-2805-486a-802b-9c17ec0380b7
+ref table LocalDateTable_b004c1d0-8399-48a1-975b-bdafc48a94e8
+ref table LocalDateTable_503720ef-a2f3-441e-9b3b-157abc721904
+ref table LocalDateTable_98758c1e-4083-4ce7-8ed3-f42fe17513d1
+ref table LocalDateTable_27f51226-5c4f-4afc-aab4-1a3d28618874
+ref table LocalDateTable_d9b856d3-4c15-4586-a438-2aaad2354942
+ref table LocalDateTable_55e9b9bf-1303-4742-bf03-f8a1e8dd7d40
+ref table LocalDateTable_d3c732fa-48ea-401b-a6a9-9230accfb516
+ref table LocalDateTable_a113c169-8907-4ef3-bd7d-9cc7c3278304
+ref table LocalDateTable_bdb7161f-7415-4274-9eda-de69f814d07c
+ref table LocalDateTable_9e4fb551-ea9c-43e9-9421-2a48dfb038eb
+ref table LocalDateTable_249fcc37-9057-4a94-8d2e-0046788d85ba
+ref table LocalDateTable_65b6fdf8-84fa-44d6-8657-5d913c8f28dd
+ref table Consulta1
+
+ref cultureInfo pt-BR
+

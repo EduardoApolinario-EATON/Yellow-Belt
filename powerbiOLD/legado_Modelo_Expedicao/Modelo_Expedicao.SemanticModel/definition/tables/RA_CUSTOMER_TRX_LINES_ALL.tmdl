@@ -1,0 +1,104 @@
+table RA_CUSTOMER_TRX_LINES_ALL
+	lineageTag: exp-ra-customer-trx-lines-all
+
+	column CUSTOMER_TRX_LINE_ID
+		dataType: string
+		lineageTag: exp-ractrxl-customer-trx-line-id
+		summarizeBy: none
+		sourceColumn: CUSTOMER_TRX_LINE_ID
+
+	column CUSTOMER_TRX_ID
+		dataType: string
+		lineageTag: exp-ractrxl-customer-trx-id
+		summarizeBy: none
+		sourceColumn: CUSTOMER_TRX_ID
+
+	column LINE_NUMBER
+		dataType: double
+		lineageTag: exp-ractrxl-line-number
+		summarizeBy: none
+		sourceColumn: LINE_NUMBER
+
+	column LINE_TYPE
+		dataType: string
+		lineageTag: exp-ractrxl-line-type
+		summarizeBy: none
+		sourceColumn: LINE_TYPE
+
+	column QUANTITY_ORDERED
+		dataType: double
+		lineageTag: exp-ractrxl-quantity-ordered
+		summarizeBy: sum
+		sourceColumn: QUANTITY_ORDERED
+
+	column QUANTITY_INVOICED
+		dataType: double
+		lineageTag: exp-ractrxl-quantity-invoiced
+		summarizeBy: sum
+		sourceColumn: QUANTITY_INVOICED
+
+	column EXTENDED_AMOUNT
+		dataType: double
+		lineageTag: exp-ractrxl-extended-amount
+		summarizeBy: sum
+		sourceColumn: EXTENDED_AMOUNT
+
+	column VAT_TAX_ID
+		dataType: string
+		lineageTag: exp-ractrxl-vat-tax-id
+		summarizeBy: none
+		sourceColumn: VAT_TAX_ID
+
+	column INVENTORY_ITEM_ID
+		dataType: string
+		lineageTag: exp-ractrxl-inventory-item-id
+		summarizeBy: none
+		sourceColumn: INVENTORY_ITEM_ID
+
+	column WAREHOUSE_ID
+		dataType: string
+		lineageTag: exp-ractrxl-warehouse-id
+		summarizeBy: none
+		sourceColumn: WAREHOUSE_ID
+
+	column INTERFACE_LINE_ATTRIBUTE1
+		dataType: string
+		lineageTag: exp-ractrxl-ila1
+		summarizeBy: none
+		sourceColumn: INTERFACE_LINE_ATTRIBUTE1
+
+	column INTERFACE_LINE_ATTRIBUTE3
+		dataType: string
+		lineageTag: exp-ractrxl-ila3
+		summarizeBy: none
+		sourceColumn: INTERFACE_LINE_ATTRIBUTE3
+
+	column INTERFACE_LINE_ATTRIBUTE6
+		dataType: string
+		lineageTag: exp-ractrxl-ila6
+		summarizeBy: none
+		sourceColumn: INTERFACE_LINE_ATTRIBUTE6
+
+	column TAX_CLASSIFICATION_CODE
+		dataType: string
+		lineageTag: exp-ractrxl-tax-classification-code
+		summarizeBy: none
+		sourceColumn: TAX_CLASSIFICATION_CODE
+
+	column GLOBAL_ATTRIBUTE19
+		dataType: string
+		lineageTag: exp-ractrxl-global-attribute19
+		summarizeBy: none
+		sourceColumn: GLOBAL_ATTRIBUTE19
+
+	partition RA_CUSTOMER_TRX_LINES_ALL-Partition = m
+		mode: import
+		source =
+				let
+					Source = PowerBI.Dataflows(null),
+					Workspace = Source{[workspaceId=#"WorkspaceId"]}[Data],
+					Dataflow = Workspace{[dataflowName="BRZ_ORACLE_AR_DOC_CUR"]}[Data],
+					Entity = Dataflow{[entity="RA_CUSTOMER_TRX_LINES_ALL"]}[Data]
+				in
+					Entity
+

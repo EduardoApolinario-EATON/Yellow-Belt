@@ -1,0 +1,116 @@
+cultureInfo pt-BR
+
+	linguisticMetadata =
+			{
+			  "Version": "2.0.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "notasfiscais.qtd_prontos": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "NotasFiscais",
+			          "ConceptualProperty": "Qtd Prontos"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Prontas": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "notasfiscais.qtd_paga_guia": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "NotasFiscais",
+			          "ConceptualProperty": "Qtd Paga Guia"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Paga Guia": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "notasfiscais.qtd_oleo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "NotasFiscais",
+			          "ConceptualProperty": "Qtd Oleo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Óleo": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "notasfiscais.qtd_excecoes": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "NotasFiscais",
+			          "ConceptualProperty": "Qtd Excecoes"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Exceções": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "notasfiscais.qtd_chaves": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "NotasFiscais",
+			          "ConceptualProperty": "Qtd Chaves"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Quantidade de Chaves": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    }
+			  }
+			}
+		contentType: json
+

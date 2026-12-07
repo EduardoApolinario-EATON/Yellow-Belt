@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "EXPEDICAO - VALINHOS"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "3791d03d-84c6-458e-90de-e6ac381b38f5"
+  }
+}

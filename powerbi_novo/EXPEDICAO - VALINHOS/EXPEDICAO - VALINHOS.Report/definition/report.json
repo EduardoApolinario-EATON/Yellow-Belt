@@ -1,0 +1,105 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.3.0/schema.json",
+  "themeCollection": {
+    "baseTheme": {
+      "name": "Fluent2-CY26SU11",
+      "reportVersionAtImport": {
+        "visual": "2.14.0",
+        "report": "3.4.0",
+        "page": "2.3.1"
+      },
+      "type": "SharedResources"
+    },
+    "customTheme": {
+      "name": "Expedicao_AFT07784584474928113.json",
+      "reportVersionAtImport": {
+        "visual": "2.10.0",
+        "report": "3.4.0",
+        "page": "2.3.1"
+      },
+      "type": "RegisteredResources"
+    }
+  },
+  "objects": {
+    "outspacePane": [
+      {
+        "properties": {
+          "expanded": {
+            "expr": {
+              "Literal": {
+                "Value": "true"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "resourcePackages": [
+    {
+      "name": "RegisteredResources",
+      "type": "RegisteredResources",
+      "items": [
+        {
+          "name": "Designer026595342618194295.png",
+          "path": "Designer026595342618194295.png",
+          "type": "Image"
+        },
+        {
+          "name": "Designer2613205970066751.png",
+          "path": "Designer2613205970066751.png",
+          "type": "Image"
+        },
+        {
+          "name": "Designer4140908695027524.png",
+          "path": "Designer4140908695027524.png",
+          "type": "Image"
+        },
+        {
+          "name": "Designer47150292029022023.png",
+          "path": "Designer47150292029022023.png",
+          "type": "Image"
+        },
+        {
+          "name": "Designer7496679126829708.png",
+          "path": "Designer7496679126829708.png",
+          "type": "Image"
+        },
+        {
+          "name": "Designer764699678497076.png",
+          "path": "Designer764699678497076.png",
+          "type": "Image"
+        },
+        {
+          "name": "Designer9553472246804108.png",
+          "path": "Designer9553472246804108.png",
+          "type": "Image"
+        },
+        {
+          "name": "eaton-brand-signature-full-col04916350487565613.png",
+          "path": "eaton-brand-signature-full-col04916350487565613.png",
+          "type": "Image"
+        },
+        {
+          "name": "Expedicao_AFT07784584474928113.json",
+          "path": "Expedicao_AFT07784584474928113.json",
+          "type": "Image"
+        }
+      ]
+    },
+    {
+      "name": "SharedResources",
+      "type": "SharedResources",
+      "items": [
+        {
+          "name": "Fluent2-CY26SU11",
+          "path": "BaseThemes/Fluent2-CY26SU11.json",
+          "type": "BaseTheme"
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "useEnhancedTooltips": true
+  }
+}

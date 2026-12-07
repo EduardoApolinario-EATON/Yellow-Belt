@@ -1,0 +1,255 @@
+relationship d74a88bb-e7a0-4a78-b6c9-751b4c58b7f0
+	joinOnDateBehavior: datePartOnly
+	fromColumn: RA_CUSTOMER_TRX_ALL.TRX_DATE
+	toColumn: LocalDateTable_75b1a6bd-69bb-4190-97c4-4ae97685a9fc.Date
+
+relationship b7abde27-5676-43b7-bdf1-b5ba1780b2af
+	joinOnDateBehavior: datePartOnly
+	fromColumn: RA_CUSTOMER_TRX_ALL.LAST_UPDATE_DATE
+	toColumn: LocalDateTable_0d6ef053-9b7e-4051-9f48-3c19aa769754.Date
+
+relationship bb6bc7b8-2556-428b-8db5-ac2600ef64aa
+	joinOnDateBehavior: datePartOnly
+	fromColumn: CLL_F031_ELECTRONIC_TRX_ALL.LAST_UPDATE_DATE
+	toColumn: LocalDateTable_4901191a-dfcf-419b-82b2-ee452b20d109.Date
+
+relationship 490b5df7-0b54-4de6-8761-afe282026039
+	joinOnDateBehavior: datePartOnly
+	fromColumn: NotasFiscais.TRX_DATE
+	toColumn: LocalDateTable_dcfc61c7-bfe5-4165-8953-6079a7c27932.Date
+
+relationship cfbe11fe-e325-47fa-8cd9-fdab490188c4
+	joinOnDateBehavior: datePartOnly
+	fromColumn: NotasFiscais.DATA_HORA_FAT
+	toColumn: LocalDateTable_8d5ac244-c7c9-43bc-a6de-00cf6af21fce.Date
+
+relationship 48619206-8fc1-4b98-bb96-9bbf342e7a3b
+	joinOnDateBehavior: datePartOnly
+	fromColumn: NFS_IMPRESSAS.DataImpressao
+	toColumn: LocalDateTable_fd5fda51-169a-49e8-bfa7-d45fbc58a8c4.Date
+
+relationship 0c043433-001f-4f16-99fe-a7eb9893c6c4
+	joinOnDateBehavior: datePartOnly
+	fromColumn: NFS_IMPRESSAS.Modified
+	toColumn: LocalDateTable_b07b58e9-e2ff-43f8-bbd3-79fa06ebfba0.Date
+
+relationship dcf35fb5-3ef4-42a4-9cee-2c6317dba2b1
+	joinOnDateBehavior: datePartOnly
+	fromColumn: NFS_IMPRESSAS.Created
+	toColumn: LocalDateTable_0120d059-ae34-49cb-8e14-55df3fef6559.Date
+
+relationship 8bd55e53-f573-4664-9d2c-2994d76d9a60
+	joinOnDateBehavior: datePartOnly
+	fromColumn: RA_CUSTOMER_TRX_ALL.CREATION_DATE
+	toColumn: LocalDateTable_3e75db8f-ad0f-48cc-be67-8b67c1757806.Date
+
+relationship eeb91416-e718-42d2-adeb-8fa33d85644d
+	joinOnDateBehavior: datePartOnly
+	fromColumn: RA_CUSTOMER_TRX_ALL.TERM_DUE_DATE
+	toColumn: LocalDateTable_d0e3af8a-84e8-4603-af8b-4e48cb004a20.Date
+
+relationship 14191b2d-524d-4c82-bf8d-784d2e0a91b6
+	joinOnDateBehavior: datePartOnly
+	fromColumn: RA_CUSTOMER_TRX_ALL.PRINTING_ORIGINAL_DATE
+	toColumn: LocalDateTable_2878453c-eb4a-462c-a0a9-7912c25add6d.Date
+
+relationship ee660e29-5263-4740-a2c6-030e850c3956
+	joinOnDateBehavior: datePartOnly
+	fromColumn: RA_CUSTOMER_TRX_ALL.PRINTING_LAST_PRINTED
+	toColumn: LocalDateTable_dc3ca177-984f-47bb-820d-65c919769209.Date
+
+relationship cb3d1496-3ab6-467b-b1f4-ae962e25cccd
+	joinOnDateBehavior: datePartOnly
+	fromColumn: RA_CUSTOMER_TRX_ALL.PURCHASE_ORDER_DATE
+	toColumn: LocalDateTable_18473392-beb2-402a-b49d-481a20b2da35.Date
+
+relationship 463134ea-a615-45b2-8bcb-a3e0859e9981
+	joinOnDateBehavior: datePartOnly
+	fromColumn: RA_CUSTOMER_TRX_ALL.CUSTOMER_REFERENCE_DATE
+	toColumn: LocalDateTable_4152ecfe-e15e-4ab1-9b0b-b8d0fb216cad.Date
+
+relationship 04780c2d-ec1d-4f20-be30-3f23d8317a68
+	joinOnDateBehavior: datePartOnly
+	fromColumn: RA_CUSTOMER_TRX_ALL.EXCHANGE_DATE
+	toColumn: LocalDateTable_ff5d3839-2c4a-4274-ab20-8f8c3862448d.Date
+
+relationship f6a5c28a-b867-4d7e-a974-27dc89b3ee5e
+	joinOnDateBehavior: datePartOnly
+	fromColumn: RA_CUSTOMER_TRX_ALL.END_DATE_COMMITMENT
+	toColumn: LocalDateTable_84430c3a-6702-48f7-a4fc-32bd96e5861b.Date
+
+relationship 00b253e9-1e6a-4836-97ec-79e3498b5ef7
+	joinOnDateBehavior: datePartOnly
+	fromColumn: RA_CUSTOMER_TRX_ALL.START_DATE_COMMITMENT
+	toColumn: LocalDateTable_38bd9e52-7077-4d82-8886-a01016f93486.Date
+
+relationship 6ef7f18b-1859-4a07-9674-2b1082d6e2aa
+	joinOnDateBehavior: datePartOnly
+	fromColumn: RA_CUSTOMER_TRX_ALL.PROGRAM_UPDATE_DATE
+	toColumn: LocalDateTable_779fb8ca-c02b-48d4-9948-18b4d27025bc.Date
+
+relationship 9200eaef-5eda-4da8-b72e-5cfeacc1aa5f
+	joinOnDateBehavior: datePartOnly
+	fromColumn: RA_CUSTOMER_TRX_ALL.SHIP_DATE_ACTUAL
+	toColumn: LocalDateTable_9bb9c772-ab42-4a6e-bb18-1c82786a5856.Date
+
+relationship cd0bae17-87db-4b31-9c5d-1b98f8d3a382
+	joinOnDateBehavior: datePartOnly
+	fromColumn: RA_CUSTOMER_TRX_ALL.BILLING_DATE
+	toColumn: LocalDateTable_9efe7eec-dbe1-4051-b4d2-19e0e1ce50e2.Date
+
+relationship 2e0a349a-ce94-4cb3-8790-5231dd91bdf0
+	joinOnDateBehavior: datePartOnly
+	fromColumn: RA_CUSTOMER_TRX_LINES_ALL.LAST_UPDATE_DATE
+	toColumn: LocalDateTable_aa6caff2-a34f-48ac-924d-00920f079e56.Date
+
+relationship 9193e4cf-3561-44fd-ba1e-bec5f0a62325
+	joinOnDateBehavior: datePartOnly
+	fromColumn: RA_CUSTOMER_TRX_LINES_ALL.CREATION_DATE
+	toColumn: LocalDateTable_7bfad4f3-23f2-40e1-a552-a6b382b85b21.Date
+
+relationship 4c1df071-1211-44bb-a3bd-0a0b8549b79c
+	joinOnDateBehavior: datePartOnly
+	fromColumn: RA_CUSTOMER_TRX_LINES_ALL.SALES_ORDER_DATE
+	toColumn: LocalDateTable_e1ea40af-032c-4e3e-a02a-1dfbf662b34a.Date
+
+relationship 5c0d1559-261f-4336-9600-5bbded46350b
+	joinOnDateBehavior: datePartOnly
+	fromColumn: RA_CUSTOMER_TRX_LINES_ALL.PROGRAM_UPDATE_DATE
+	toColumn: LocalDateTable_500d2c2c-5e41-4088-a920-f94df22be1af.Date
+
+relationship 4e19b16f-7ef7-448b-9aae-1959553601f1
+	joinOnDateBehavior: datePartOnly
+	fromColumn: RA_CUSTOMER_TRX_LINES_ALL.RULE_START_DATE
+	toColumn: LocalDateTable_e97fc735-c8c1-48fd-81ad-12dac5c55bd0.Date
+
+relationship 1868196e-1904-4ea0-a4da-980c190ff96e
+	joinOnDateBehavior: datePartOnly
+	fromColumn: RA_CUSTOMER_TRX_LINES_ALL.RULE_END_DATE
+	toColumn: LocalDateTable_820e277c-317b-4110-9ea1-9f26357a33be.Date
+
+relationship ce534898-8c1c-486f-9a81-e2360fa54b5e
+	joinOnDateBehavior: datePartOnly
+	fromColumn: OE_ORDER_LINES_ALL.REQUEST_DATE
+	toColumn: LocalDateTable_58c14a1d-31d7-476f-aba4-d254b976c86e.Date
+
+relationship 4685b3a7-5714-42bd-919f-3d0d94982240
+	joinOnDateBehavior: datePartOnly
+	fromColumn: OE_ORDER_LINES_ALL.PROMISE_DATE
+	toColumn: LocalDateTable_d0d3e8bb-a2bd-474b-8b37-3844560cc881.Date
+
+relationship 76e9b325-f423-4c3f-80a2-a39619c6f155
+	joinOnDateBehavior: datePartOnly
+	fromColumn: OE_ORDER_LINES_ALL.SCHEDULE_SHIP_DATE
+	toColumn: LocalDateTable_a7b7d259-2ac4-4efb-8edc-761515a8f648.Date
+
+relationship fcf957b4-b66a-4f8d-abf3-7d9fb99f6fe9
+	joinOnDateBehavior: datePartOnly
+	fromColumn: OE_ORDER_LINES_ALL.TAX_DATE
+	toColumn: LocalDateTable_2a34d536-8506-46c4-a974-168cc7998077.Date
+
+relationship f6b93c17-097b-4c1c-a3a5-8955658e346b
+	joinOnDateBehavior: datePartOnly
+	fromColumn: OE_ORDER_LINES_ALL.PRICING_DATE
+	toColumn: LocalDateTable_de09c252-3a5a-4e12-9711-f8511bdcc04e.Date
+
+relationship b404aaf8-1de4-43e1-bfd1-efd18fcdd79b
+	joinOnDateBehavior: datePartOnly
+	fromColumn: OE_ORDER_LINES_ALL.CREATION_DATE
+	toColumn: LocalDateTable_9eaae40a-7899-49db-9051-0446fd15d3e6.Date
+
+relationship ec8b169d-142c-4de0-90e7-3d49bbf1d0e1
+	joinOnDateBehavior: datePartOnly
+	fromColumn: OE_ORDER_LINES_ALL.LAST_UPDATE_DATE
+	toColumn: LocalDateTable_f0c6b40d-d491-4504-8064-598f760dd0b7.Date
+
+relationship c7f90df4-b073-4507-bea0-8bc2bdfa53ae
+	joinOnDateBehavior: datePartOnly
+	fromColumn: OE_ORDER_LINES_ALL.PROGRAM_UPDATE_DATE
+	toColumn: LocalDateTable_60ae58b8-4d25-401a-809c-9795292a7956.Date
+
+relationship 1dc41914-756d-4361-ad08-c936aef8e99e
+	joinOnDateBehavior: datePartOnly
+	fromColumn: OE_ORDER_LINES_ALL.ACTUAL_SHIPMENT_DATE
+	toColumn: LocalDateTable_0931f4ba-f9a8-4374-ac60-b03abf57a344.Date
+
+relationship 2b1f94eb-ea13-42a1-bedd-ef8586e2522f
+	joinOnDateBehavior: datePartOnly
+	fromColumn: OE_ORDER_LINES_ALL.ACTUAL_ARRIVAL_DATE
+	toColumn: LocalDateTable_fd9e38a6-4188-4630-9f48-368492e6fcf2.Date
+
+relationship ebdd0ba6-e883-4f0c-b37b-f6914b46824c
+	joinOnDateBehavior: datePartOnly
+	fromColumn: OE_ORDER_LINES_ALL.EARLIEST_ACCEPTABLE_DATE
+	toColumn: LocalDateTable_a9ccf52f-f764-4925-9cfa-5e274930c014.Date
+
+relationship a4a1838f-061c-4c65-b968-c08025b3eafc
+	joinOnDateBehavior: datePartOnly
+	fromColumn: OE_ORDER_LINES_ALL.EXPLOSION_DATE
+	toColumn: LocalDateTable_bd369015-6a85-41f1-8447-4dc09ed96c0d.Date
+
+relationship 18ceeb14-3141-4ffc-8913-da6e61c7d448
+	joinOnDateBehavior: datePartOnly
+	fromColumn: OE_ORDER_LINES_ALL.LATEST_ACCEPTABLE_DATE
+	toColumn: LocalDateTable_6807578a-2805-486a-802b-9c17ec0380b7.Date
+
+relationship 34e40d5d-6e11-4729-83d8-d807707f07e4
+	joinOnDateBehavior: datePartOnly
+	fromColumn: OE_ORDER_LINES_ALL.SCHEDULE_ARRIVAL_DATE
+	toColumn: LocalDateTable_b004c1d0-8399-48a1-975b-bdafc48a94e8.Date
+
+relationship 635ce491-8ecb-4bc4-8a6d-a58845c7c911
+	joinOnDateBehavior: datePartOnly
+	fromColumn: OE_ORDER_LINES_ALL.FIRST_ACK_DATE
+	toColumn: LocalDateTable_503720ef-a2f3-441e-9b3b-157abc721904.Date
+
+relationship 6b6d30ed-12aa-411d-9491-cafe3b6ab279
+	joinOnDateBehavior: datePartOnly
+	fromColumn: OE_ORDER_LINES_ALL.LAST_ACK_DATE
+	toColumn: LocalDateTable_98758c1e-4083-4ce7-8ed3-f42fe17513d1.Date
+
+relationship b94f707d-2227-4081-a084-fd5afb8bca4f
+	joinOnDateBehavior: datePartOnly
+	fromColumn: OE_ORDER_LINES_ALL.SERVICE_START_DATE
+	toColumn: LocalDateTable_27f51226-5c4f-4afc-aab4-1a3d28618874.Date
+
+relationship 5d3c629f-0c5d-430e-9b6a-02e59a3609a8
+	joinOnDateBehavior: datePartOnly
+	fromColumn: OE_ORDER_LINES_ALL.SERVICE_END_DATE
+	toColumn: LocalDateTable_d9b856d3-4c15-4586-a438-2aaad2354942.Date
+
+relationship 0bd162e3-33c3-4e7c-939c-de4fb2360243
+	joinOnDateBehavior: datePartOnly
+	fromColumn: OE_ORDER_LINES_ALL.FULFILLMENT_DATE
+	toColumn: LocalDateTable_55e9b9bf-1303-4742-bf03-f8a1e8dd7d40.Date
+
+relationship 1663a5df-2514-41af-9f5a-e9e97a8c0299
+	joinOnDateBehavior: datePartOnly
+	fromColumn: OE_ORDER_LINES_ALL.EARLIEST_SHIP_DATE
+	toColumn: LocalDateTable_d3c732fa-48ea-401b-a6a9-9230accfb516.Date
+
+relationship 96286087-e859-49ca-a35d-84acd8efc294
+	joinOnDateBehavior: datePartOnly
+	fromColumn: OE_ORDER_LINES_ALL.ORDER_FIRMED_DATE
+	toColumn: LocalDateTable_a113c169-8907-4ef3-bd7d-9cc7c3278304.Date
+
+relationship 51bbdca9-19ae-4c09-ad43-bacbe54cf4e7
+	joinOnDateBehavior: datePartOnly
+	fromColumn: OE_ORDER_LINES_ALL.ACTUAL_FULFILLMENT_DATE
+	toColumn: LocalDateTable_bdb7161f-7415-4274-9eda-de69f814d07c.Date
+
+relationship d64470a3-2c34-4550-a176-2de4fdb33905
+	joinOnDateBehavior: datePartOnly
+	fromColumn: OE_ORDER_LINES_ALL.REVREC_SIGNATURE_DATE
+	toColumn: LocalDateTable_9e4fb551-ea9c-43e9-9421-2a48dfb038eb.Date
+
+relationship d8b95618-82b5-45f4-8fcc-9b166bb3e214
+	joinOnDateBehavior: datePartOnly
+	fromColumn: OE_ORDER_LINES_ALL.SERVICE_FIRST_PERIOD_ENDDATE
+	toColumn: LocalDateTable_249fcc37-9057-4a94-8d2e-0046788d85ba.Date
+
+relationship 2bebedc3-fa27-4937-97ca-6502b06bea26
+	joinOnDateBehavior: datePartOnly
+	fromColumn: OE_ORDER_LINES_ALL.VRM_LAST_UPDATE_DATE
+	toColumn: LocalDateTable_65b6fdf8-84fa-44d6-8657-5d913c8f28dd.Date
+

@@ -1,0 +1,64 @@
+table Consulta1
+	lineageTag: 9471480a-2080-4d52-8460-bae8f7b91307
+
+	column Dataflow
+		dataType: string
+		lineageTag: 88839b39-d731-42c0-9d04-17ee788eab27
+		summarizeBy: none
+		sourceColumn: Dataflow
+
+		annotation SummarizationSetBy = Automatic
+
+	column Total
+		dataType: string
+		lineageTag: 64cf35ea-921d-4c75-85a5-b418a2d84ffb
+		summarizeBy: none
+		sourceColumn: Total
+
+		annotation SummarizationSetBy = Automatic
+
+	column NFs_AFT
+		dataType: string
+		lineageTag: 9eceabc6-9ef1-4578-ab66-c3552339e924
+		summarizeBy: none
+		sourceColumn: NFs_AFT
+
+		annotation SummarizationSetBy = Automatic
+
+	column Ultima_NF_AFT
+		dataType: string
+		lineageTag: fd6aa211-7581-4015-8040-5724c6d525b4
+		summarizeBy: none
+		sourceColumn: Ultima_NF_AFT
+
+		annotation SummarizationSetBy = Automatic
+
+	column Ultima_Atualizacao_AFT
+		dataType: string
+		lineageTag: f36d6c03-9969-49f4-9be0-87eda30b384f
+		summarizeBy: none
+		sourceColumn: Ultima_Atualizacao_AFT
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Consulta1 = m
+		mode: import
+		source =
+				let
+				    Ws = PowerBI.Dataflows(null){[workspaceId=#"WorkspaceId"]}[Data],
+				    Check = (df as text) =>
+				        let
+				            E = Ws{[dataflowName=df]}[Data]{[entity="RA_CUSTOMER_TRX_ALL"]}[Data],
+				            Aft = Table.SelectRows(E, each List.Contains({"1832", "2232"}, Text.From([BATCH_SOURCE_ID])))
+				        in
+				            [Dataflow = df,
+				             Total = Table.RowCount(E),
+				             NFs_AFT = Table.RowCount(Aft),
+				             Ultima_NF_AFT = List.Max(Aft[TRX_DATE]),
+				             Ultima_Atualizacao_AFT = List.Max(Aft[LAST_UPDATE_DATE])],
+				    Result = Table.FromRecords({Check("BRZ_ORACLE_AR_DOC_CUR"), Check("BRZ_ORACLE_AR_DOC_HST"), Check("BRZ_ORACLE_AR_DOC")})
+				in
+				    Result
+
+	annotation PBI_ResultType = Table
+
